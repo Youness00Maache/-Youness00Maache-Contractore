@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'hvac-invoice-template',
+    title: 'HVAC Invoice Template (Free, With Filled-In Examples)',
+    description: 'A copyable HVAC invoice template with the fields to include, a service call and a system replacement example, maintenance billing and a checklist.',
+    date: '2026-11-29',
+    updated: '2026-11-29',
+    author: AUTHOR,
+    category: 'Invoicing & Payments',
+    readingTime: 6,
+    keywords: ['hvac invoice template', 'hvac invoice', 'hvac service invoice', 'hvac invoice example'],
+    related: ['free-plumbing-invoice-template', 'free-electrical-invoice-template', 'good-better-best-pricing-for-contractors'],
+  },
+  {
     slug: 'net-30-invoice-for-contractors',
     title: 'Net 30 Invoice: What It Means for Contractors',
     description: 'What a net 30 invoice means, when the 30 days start, net 30 vs due on receipt, the cash flow cost with an example, copyable wording and a checklist.',
@@ -399,7 +411,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Invoicing & Payments',
     readingTime: 7,
     keywords: ['plumbing invoice template', 'plumber invoice', 'free plumbing invoice', 'plumbing invoice example'],
-    related: ['how-to-write-a-construction-invoice', 'contractor-warranty-letter-template', 'good-better-best-pricing-for-contractors'],
+    related: ['how-to-write-a-construction-invoice', 'contractor-warranty-letter-template', 'hvac-invoice-template'],
   },
   {
     slug: 'contractor-app-that-works-offline',
