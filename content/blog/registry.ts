@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'roofing-invoice-template',
+    title: 'Roofing Invoice Template (Free, With Re-Roof Example)',
+    description: 'A copyable roofing invoice template: what to include, a re-roof example with decking change orders and deposit, a repair invoice, insurance jobs and a checklist.',
+    date: '2026-11-29',
+    updated: '2026-11-29',
+    author: AUTHOR,
+    category: 'Invoicing & Payments',
+    readingTime: 6,
+    keywords: ['roofing invoice template', 'roofing invoice', 'roofing invoice example', 'roof repair invoice'],
+    related: ['how-to-estimate-a-roofing-job', 'change-order-form-guide', 'construction-payment-schedule-template'],
+  },
+  {
     slug: 'hvac-invoice-template',
     title: 'HVAC Invoice Template (Free, With Filled-In Examples)',
     description: 'A copyable HVAC invoice template with the fields to include, a service call and a system replacement example, maintenance billing and a checklist.',
@@ -195,7 +207,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Estimating & Profit',
     readingTime: 7,
     keywords: ['how to estimate a roofing job', 'roofing estimate', 'how to price a roof', 'roofing squares calculation'],
-    related: ['construction-estimate-template', 'how-to-set-your-contractor-labor-rate', 'how-to-estimate-a-painting-job'],
+    related: ['construction-estimate-template', 'how-to-set-your-contractor-labor-rate', 'roofing-invoice-template'],
   },
   {
     slug: 'work-order-examples-for-contractors',
