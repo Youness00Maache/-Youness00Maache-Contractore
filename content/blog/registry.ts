@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'handyman-invoice-template',
+    title: 'Handyman Invoice Template (Free, With Examples)',
+    description: 'A copyable handyman invoice template with the fields to include, a five-task visit and a fixed-price job example, minimum charges, landlord billing and a checklist.',
+    date: '2026-11-29',
+    updated: '2026-11-29',
+    author: AUTHOR,
+    category: 'Invoicing & Payments',
+    readingTime: 6,
+    keywords: ['handyman invoice template', 'handyman invoice', 'handyman invoice example', 'handyman invoice sample'],
+    related: ['estimate-vs-invoice-difference', 'how-to-set-your-contractor-labor-rate', 'how-contractors-get-paid-faster'],
+  },
+  {
     slug: 'roofing-invoice-template',
     title: 'Roofing Invoice Template (Free, With Re-Roof Example)',
     description: 'A copyable roofing invoice template: what to include, a re-roof example with decking change orders and deposit, a repair invoice, insurance jobs and a checklist.',
@@ -243,7 +255,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Estimating & Profit',
     readingTime: 6,
     keywords: ['how to set your contractor labor rate', 'contractor hourly rate calculation', 'billable hours contractor', 'labor burden rate'],
-    related: ['how-to-calculate-job-profit-margin', 'job-costing-budget-vs-actual', 'time-and-materials-vs-fixed-price-contract'],
+    related: ['how-to-calculate-job-profit-margin', 'job-costing-budget-vs-actual', 'handyman-invoice-template'],
   },
   {
     slug: 'job-closeout-checklist-for-contractors',
