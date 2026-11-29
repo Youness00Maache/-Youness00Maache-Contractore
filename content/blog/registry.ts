@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'contractor-bid-template',
+    title: 'Contractor Bid Template: How to Write a Bid That Wins',
+    description: 'A copyable contractor bid template with base bid, alternates, unit prices, exclusions and validity, a filled-in subcontractor bid example and a pre-submit checklist.',
+    date: '2026-11-29',
+    updated: '2026-11-29',
+    author: AUTHOR,
+    category: 'Estimating & Profit',
+    readingTime: 6,
+    keywords: ['contractor bid template', 'bid proposal template', 'construction bid template', 'how to write a construction bid'],
+    related: ['estimate-vs-quote-vs-bid', 'construction-proposal-template', 'subcontractor-agreement-checklist'],
+  },
+  {
     slug: 'handyman-invoice-template',
     title: 'Handyman Invoice Template (Free, With Examples)',
     description: 'A copyable handyman invoice template with the fields to include, a five-task visit and a fixed-price job example, minimum charges, landlord billing and a checklist.',
@@ -135,7 +147,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Estimating & Profit',
     readingTime: 6,
     keywords: ['estimate vs quote', 'quote vs estimate', 'estimate vs bid', 'quote vs bid vs proposal', 'is an estimate legally binding'],
-    related: ['estimate-vs-invoice-difference', 'construction-estimate-template', 'construction-proposal-template'],
+    related: ['estimate-vs-invoice-difference', 'construction-proposal-template', 'contractor-bid-template'],
   },
   {
     slug: 'cost-plus-contract-for-contractors',
