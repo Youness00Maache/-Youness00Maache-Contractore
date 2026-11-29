@@ -6,11 +6,13 @@
   timer run had skipped: weekly usage at 90%).
 - METHOD CHANGED 2026-11-24 (owner): data-first topics (Search Console + Keyword Planner volumes), SERP check, one post
   at a time, 1-2 page improvements every day. See "The method" at the top of DAILY_PROCEDURE.md.
-- Posts live from this routine: 24 (20 up to 2026-11-24 + 4 on 2026-11-26). Posts before it: 24. Registry order = newest first.
-- Last data review: 2026-11-24 short review (`metrics/2026-11-24.md`, Google only). Next full review (Google + Bing,
-  Page indexing report) due 2026-11-27: DO IT on the next run.
-- Pending Google indexing requests (pending-index): none. On 2026-11-26 the 7 posts of 2026-11-24 were already indexed;
-  the electrician page, home and /estimate-generator were requested again.
+- Posts live from this routine: 28 (20 up to 2026-11-24 + 4 on 2026-11-26 + 4 on 2026-11-29). Posts before it: 24. Registry order = newest first.
+- Last data review: 2026-11-29 (`metrics/2026-11-29.md`, Google only; Bing signed out). Next review due 2026-12-02
+  (Google + Bing if the owner has signed in again).
+- Pending Google indexing requests (pending-index): none. On 2026-11-29 the 4 new posts and the margin post were
+  requested (5 accepted, no quota message).
+- BING SIGNED OUT (2026-11-29): Bing Webmaster Tools showed its signed-out page in the owner's Chrome; one Sign In click
+  did not restore it. Owner must sign in again. Until then IndexNow (scripts/indexnow-ping.ts) covers Bing submissions.
 - Unpublished work waiting on branch `seo-daily`: none (everything is on origin/main).
 - Google quota tip: run the Google requests BEFORE ~20:00 local, or at least before the Framitor job reaches its
   indexing step, because both share the account's daily quota.
@@ -39,15 +41,18 @@ Verify every fact (laws, numbers, product features) before writing. Legal and ta
 
 | Rating | Working title / target query | Intent | Notes | Status |
 | --- | --- | --- | --- | --- |
+| H | REFRESH how-to-write-a-construction-invoice (or new post) for "contractor invoice template" / "construction invoice template" | refresh / template | KP 2026-11-29: 1K-10K each; post ranks 65 (17 impr); check intent before a new post | todo |
+| H | REFRESH lien-waivers-explained for "lien waiver form" | refresh | KP 2026-11-29: lien waiver / lien waiver form 1K-10K each | todo |
+| M | REFRESH time-and-materials-vs-fixed-price-contract for "fixed price vs time and material" | refresh | GSC 2026-11-29: 31 impr at 48.8, page 72 impr at 40.9 | todo |
 | H | change order template (copyable, filled-in) | template | KP 2026-11-24: "change order template" 1K-10K; check overlap with change-order-form-guide (47 impr, pos 30.7): maybe refresh that post for this query instead | used 2026-11-26 |
 | H | construction proposal template | template | KP: 1K-10K; distinct from scope of work and estimate template; link estimate-vs-quote-vs-bid | used 2026-11-26 |
 | H | subcontractor agreement: what to include (checklist) | template | KP: subcontractor agreement / contract 1K-10K each; not legal advice; app: subcontracts (Premium) | used 2026-11-26 |
 | H | certificate of completion (construction) template | template | KP: certificate of completion 1K-10K, construction variant 100-1K | used 2026-11-26 |
 | M | net 30 invoice: what it means for contractors | question | KP: net30 1K-10K, net 30 invoice 100-1K; "net 30 vs due on receipt" row below | used 2026-11-26 |
 | M | HVAC service call pricing: flat fee vs hourly | comparison / trade | KP: 100-1K (service call cost, average hvac service call cost); write for HVAC contractors, no invented prices | todo |
-| M | HVAC invoice template | template / trade | KP: 100-1K; model: free-electrical-invoice-template | todo |
-| M | bid proposal / contractor bid template | template | KP: 100-1K each; link estimate-vs-quote-vs-bid | todo |
-| H | REFRESH how-to-calculate-job-profit-margin for "markup vs margin" | refresh | KP: markup vs margin 1K-10K; post ranks ~60 for "job margin" (54 impr) | todo |
+| M | HVAC invoice template | template / trade | KP: 100-1K; model: free-electrical-invoice-template | used 2026-11-29 |
+| M | bid proposal / contractor bid template | template | KP: 100-1K each; link estimate-vs-quote-vs-bid | used 2026-11-29 |
+| H | REFRESH how-to-calculate-job-profit-margin for "markup vs margin" | refresh | KP: markup vs margin 1K-10K; post ranks ~60 for "job margin" (54 impr) | done 2026-11-29 (metadata + question H2s); judge 12-05 |
 | H | work order examples (filled-in, by trade) | template | data 2026-11-20: "work order example" 7, "example of work order" 5, "work order sample"; work-order-template ranks 55; distinct intent: examples, link to the template | used 2026-11-22 |
 | H | can construction contracts and change orders be signed electronically (is it legally binding) | question | data 2026-11-20: question queries rank 2-3.5; rules vary, not legal advice; check overlap with e-signatures-for-contractors first (maybe extend that post instead) | todo |
 | M | what is a good job margin for small contractors | question | data 2026-11-20: "job margin" 26 impr at pos 55; no invented benchmarks; overlap check with the profit margin post | todo |
@@ -67,7 +72,7 @@ Verify every fact (laws, numbers, product features) before writing. Legal and ta
 | H | how to estimate a roofing job (squares, waste, tear-off) | how-to / trade | link /for/roofers | used 2026-11-22 |
 | H | how to estimate a deck / fence / landscaping job | how-to / trade | deck used 2026-11-24; fence, landscaping todo | todo |
 | H | HVAC service call pricing: flat rate vs hourly | comparison / trade | link /for/hvac | todo |
-| M | free HVAC / roofing / painting / landscaping / handyman invoice template (one per trade) | template | model: free-plumbing-invoice-template | todo |
+| M | free HVAC / roofing / painting / landscaping / handyman invoice template (one per trade) | template | model: free-plumbing-invoice-template; KP 2026-11-29: each 100-1K | HVAC, roofing, handyman used 2026-11-29; painting, landscaping todo |
 | M | how to set your labor rate (burden, overhead, billable hours) | how-to | formula and example | used 2026-11-20 |
 | M | how much markup to put on materials | question | markup vs margin link, no fixed "right" number | todo |
 | M | retainage explained for subcontractors | question | KP 1K-10K | used 2026-11-24 |
@@ -85,6 +90,41 @@ Verify every fact (laws, numbers, product features) before writing. Legal and ta
 | L | how to write a change order for a handyman job (example) | how-to / trade | | todo |
 
 ## Daily entries
+
+### 2026-11-29 (published: 4 articles + 1 improvement + data review)
+Usage at start: weekly 62% (all models), Fable weekly 0%, no 5-hour window reported (information only). No entries for
+2026-11-27 and 2026-11-28 (nothing from those days on origin/main or on this branch; the review due 11-27 was done today).
+Topics and volumes (Keyword Planner, US, English, read today): hvac invoice template 100-1K, roofing invoice template
+100-1K, handyman invoice template 100-1K, contractor bid template / bid proposal template / construction bid template
+100-1K each. Search Console 28 days (11/11-11/27): 4 clicks, 2.23K impressions, CTR 0.2%, position 40 (7 days: 1 click,
+1.1K impressions, position 43.6). Snapshot: `metrics/2026-11-29.md`.
+SERP check (WebSearch, summaries only): all four are vendor template pages (QuickBooks, FreshBooks, Wave, Xero, Jobber,
+Housecall Pro, ServiceTitan, Smartsheet, PandaDoc, Proposify). Ours add trade-specific field tables (diagnostic fee,
+refrigerant, serials; estimate reference, decking change orders, deposit; minimum charge, supplied-by-customer), filled-in
+examples whose numbers add up, copyable templates and checklists. The bid post is about bidding to a GC/owner's bid
+package (addenda, alternates, unit prices, validity), distinct from the proposal post.
+
+| # | Slug | Target query | Intent | URL | Live (Googlebot) | IndexNow | Google request | Bing |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | hvac-invoice-template | hvac invoice template | template | https://www.contractordocs.app/blog/hvac-invoice-template | 200, title, JSON-LD ok, in sitemap | HTTP 200 (76 URLs) | requested | IndexNow only (signed out) |
+| 2 | roofing-invoice-template | roofing invoice template | template | https://www.contractordocs.app/blog/roofing-invoice-template | same | HTTP 200 (79 URLs) | requested | IndexNow only |
+| 3 | handyman-invoice-template | handyman invoice template | template | https://www.contractordocs.app/blog/handyman-invoice-template | same | HTTP 200 (79 URLs) | requested | IndexNow only |
+| 4 | contractor-bid-template | contractor bid template / bid proposal template | template | https://www.contractordocs.app/blog/contractor-bid-template | same | HTTP 200 (79 URLs) | requested | IndexNow only |
+
+Improved https://www.contractordocs.app/blog/how-to-calculate-job-profit-margin: title "Markup vs Margin: How to
+Calculate Job Profit Margin", description, answer starts with "Markup vs margin", 5 H2s rephrased as questions ("What is
+the difference between markup and margin?", "How do you calculate job margin? A worked example"...), keywords, updated =
+2026-11-29 (because: 113 impressions, 0 clicks, position 58.9; "job margin" 87 impressions at 66.2; "markup vs margin"
+1K-10K). Google request accepted. Judge at the 12-05 review.
+Related lists: plumbing invoice -> HVAC invoice; roofing estimate -> roofing invoice; labor rate -> handyman invoice;
+estimate vs quote vs bid -> contractor bid template.
+Checks: lint after each post; tsc before post 1 and before the last push; build and seo:check before every push (79
+pages). Pushes: eff4145, f99ef31, 10c2988, 4d3b65e (fast-forward). Posts 3 and 4 had to be lengthened (lint minimum 1200
+words): a "notes" section and a "follow up on a bid" section.
+Google: 5 requests accepted, no quota message. Bing: Webmaster Tools signed out (owner action needed); IndexNow HTTP 200.
+Product claims checked in content/landing/pages/for-hvac.ts, for-roofers.ts, for-handyman.ts (Repeat this invoice,
+Measure for squares, deposit invoice conversion, Before/after report, Copy to another job, Pay now link, Mark as paid).
+The bid post says ContractorDocs is not a bid-board service.
 
 ### 2026-11-26 (published: 4 articles + 1 improvement)
 Usage at start: weekly 0% (all models), no 5-hour window reported (information only). No entry for 2026-11-25 (nothing
