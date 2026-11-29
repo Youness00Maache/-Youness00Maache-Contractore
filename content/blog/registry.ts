@@ -519,13 +519,14 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   },
   {
     slug: 'how-to-calculate-job-profit-margin',
-    title: 'How to Calculate Job Profit Margin (Markup vs. Margin Explained)',
-    description: 'The difference between markup and margin, the formulas with worked examples, how overhead fits in, and how to track the real profit of every construction job.',
+    title: 'Markup vs Margin: How to Calculate Job Profit Margin',
+    description: 'Markup vs margin for contractors: both formulas, a conversion table, worked job margin examples, how overhead fits in, and how to track each job’s real profit.',
     date: PUBLISHED,
+    updated: '2026-11-29',
     author: AUTHOR,
     category: 'Estimating & Profit',
     readingTime: 8,
-    keywords: ['job profit margin', 'markup vs margin', 'construction profit margin', 'contractor overhead'],
+    keywords: ['markup vs margin', 'job margin', 'job profit margin', 'construction profit margin', 'contractor overhead'],
     related: ['construction-estimate-template', 'how-to-set-your-contractor-labor-rate', 'construction-time-sheet-tracking'],
   },
   {

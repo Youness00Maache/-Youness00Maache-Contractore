@@ -3,7 +3,7 @@ import type { BlogPostContent } from '../types.ts';
 const post: BlogPostContent = {
   slug: 'how-to-calculate-job-profit-margin',
   answer:
-    'Job profit margin is profit divided by the price the client pays; markup is profit divided by your cost. A 25% markup is only a 20% margin, so to hit a target margin divide your cost by (1 − margin) instead of multiplying it by (1 + markup), then track estimated vs. actual costs while the job is running.',
+    'Markup vs margin: markup is profit divided by your cost, and margin (your job margin) is profit divided by the price the client pays. A 25% markup is only a 20% margin, so to hit a target margin divide your cost by (1 − margin) instead of multiplying it by (1 + markup), then track estimated vs. actual costs while the job is running.',
   takeaways: [
     'Markup is profit divided by cost; margin is profit divided by price. A 25% markup is only a 20% margin.',
     'To hit a target margin, divide cost by (1 − margin) instead of multiplying it by (1 + margin).',
@@ -14,7 +14,7 @@ const post: BlogPostContent = {
 
 This guide gives you the formulas for markup and margin, a conversion table, how overhead changes the picture, and worked examples with round, hypothetical numbers. It finishes with a simple way to track estimated versus actual costs on every job, so you learn what a job earned while you can still do something about it.
 
-## Markup vs. margin: the two formulas
+## What is the difference between markup and margin?
 
 Both numbers start from the same two inputs: what the job costs you and what you charge for it.
 
@@ -35,7 +35,7 @@ Same job, same dollars, two different percentages. Neither is wrong; they answer
 
 The second formula is the one people get wrong. To earn a 20% margin you divide by 0.80; you don't multiply by 1.20. Multiplying $10,000 by 1.20 gives $12,000, which is a 20% markup and only a 16.7% margin.
 
-## Markup to margin conversion table
+## How do you convert markup to margin?
 
 Use this table when you know the margin you want and need the markup, or the multiplier, to apply to your costs.
 
@@ -57,7 +57,7 @@ If you need a number that isn't in the table, use the conversion formulas:
 
 Notice how the gap widens as the numbers climb. At 10% the difference is small. At a 40% margin you need a 66.7% markup, and anyone who confuses the two is leaving real money behind.
 
-## Gross profit, net profit and where overhead fits
+## Is job margin gross or net profit?
 
 The margin on a single job is usually a **gross** margin: price minus the direct costs of that job, meaning labor, materials, subcontractors, equipment and disposal. It's not what you keep.
 
@@ -78,7 +78,7 @@ There are a few common ways to spread overhead across jobs. Pick one and use it 
 
 Use real figures from last year's books, adjusted for changes you know are coming. If your books lump overhead and job costs together, your accountant can help you separate them.
 
-## Worked example: working back from the profit you want
+## How do you calculate job margin? A worked example
 
 Here's a hypothetical small remodeling company. All numbers are round examples, not benchmarks.
 
@@ -120,7 +120,7 @@ Many contractors mark up labor, materials and subs at different rates. That's fi
 
 The profit is $4,650, a margin of about 23.7%, which falls short of the 25% this company needs. The cost mix of each job decides the blended margin, so a material-heavy job priced this way earns a lower margin than a labor-heavy one. Check the total margin before you send any price.
 
-## Tracking estimated vs. actual costs on every job
+## How do you track the real margin of a job?
 
 The margin on an estimate is a forecast. The real margin only exists after the work is done, and the only way to know it is to track actual costs against the estimate, in the same categories.
 
