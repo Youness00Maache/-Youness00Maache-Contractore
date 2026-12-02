@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'landscaping-invoice-template',
+    title: 'Landscaping Invoice Template (Free, With Examples)',
+    description: 'A copyable landscaping invoice template with the fields to include, a monthly maintenance invoice and a mulch install with deposit example, units and a checklist.',
+    date: '2026-12-02',
+    updated: '2026-12-02',
+    author: AUTHOR,
+    category: 'Invoicing & Payments',
+    readingTime: 6,
+    keywords: ['landscaping invoice template', 'lawn care invoice template', 'landscaping invoice example', 'landscaper invoice'],
+    related: ['handyman-invoice-template', 'how-much-deposit-can-a-contractor-ask-for', 'net-30-invoice-for-contractors'],
+  },
+  {
     slug: 'contractor-bid-template',
     title: 'Contractor Bid Template: How to Write a Bid That Wins',
     description: 'A copyable contractor bid template with base bid, alternates, unit prices, exclusions and validity, a filled-in subcontractor bid example and a pre-submit checklist.',
