@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'painting-invoice-template',
+    title: 'Painting Invoice Template (Free, With Examples)',
+    description: 'A copyable painting invoice template with the fields to include, an interior repaint example with a change order and deposit, a touch-up example and a checklist.',
+    date: '2026-12-02',
+    updated: '2026-12-02',
+    author: AUTHOR,
+    category: 'Invoicing & Payments',
+    readingTime: 6,
+    keywords: ['painting invoice template', 'painter invoice template', 'painting invoice example', 'house painting invoice'],
+    related: ['how-to-estimate-a-painting-job', 'change-order-form-guide', 'how-much-deposit-can-a-contractor-ask-for'],
+  },
+  {
     slug: 'landscaping-invoice-template',
     title: 'Landscaping Invoice Template (Free, With Examples)',
     description: 'A copyable landscaping invoice template with the fields to include, a monthly maintenance invoice and a mulch install with deposit example, units and a checklist.',
