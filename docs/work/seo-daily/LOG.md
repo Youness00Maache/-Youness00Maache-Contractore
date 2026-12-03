@@ -6,13 +6,16 @@
   timer run had skipped: weekly usage at 90%).
 - METHOD CHANGED 2026-11-24 (owner): data-first topics (Search Console + Keyword Planner volumes), SERP check, one post
   at a time, 1-2 page improvements every day. See "The method" at the top of DAILY_PROCEDURE.md.
-- Posts live from this routine: 28 (20 up to 2026-11-24 + 4 on 2026-11-26 + 4 on 2026-11-29). Posts before it: 24. Registry order = newest first.
-- Last data review: 2026-11-29 (`metrics/2026-11-29.md`, Google only; Bing signed out). Next review due 2026-12-02
-  (Google + Bing if the owner has signed in again).
-- Pending Google indexing requests (pending-index): none. On 2026-11-29 the 4 new posts and the margin post were
-  requested (5 accepted, no quota message).
-- BING SIGNED OUT (2026-11-29): Bing Webmaster Tools showed its signed-out page in the owner's Chrome; one Sign In click
-  did not restore it. Owner must sign in again. Until then IndexNow (scripts/indexnow-ping.ts) covers Bing submissions.
+- Posts live from this routine: 31 (20 up to 2026-11-24 + 4 on 2026-11-26 + 4 on 2026-11-29 + 3 on 2026-12-03). Posts before it: 24. Registry order = newest first.
+- Last data review: 2026-12-03 (`metrics/2026-12-03.md`, Google only; Bing signed out). Next review due 2026-12-06.
+- Pending Google indexing requests (pending-index): https://www.contractordocs.app/blog/how-to-write-a-construction-invoice
+  (quota exceeded on 2026-12-03 after 4 accepted requests; request it first next run).
+- Keyword Planner (2026-12-03): clicking inside Google Ads asked for a browser approval that nobody answered in the
+  unattended run. Backlog volumes are from 2026-11-29; the backlog has no unused topic with a known volume left, so the
+  next run should try Keyword Planner first (seeds: material markup, fence estimate, landscaping estimate, final
+  walkthrough checklist, construction schedule template, late fee invoice, sales tax on labor).
+- BING SIGNED OUT (2026-11-29, still on 2026-12-03): Bing Webmaster Tools shows its signed-out page in the owner's
+  Chrome. Owner must sign in again. Until then IndexNow (scripts/indexnow-ping.ts) covers Bing submissions.
 - Unpublished work waiting on branch `seo-daily`: none (everything is on origin/main).
 - Google quota tip: run the Google requests BEFORE ~20:00 local, or at least before the Framitor job reaches its
   indexing step, because both share the account's daily quota.
@@ -41,7 +44,7 @@ Verify every fact (laws, numbers, product features) before writing. Legal and ta
 
 | Rating | Working title / target query | Intent | Notes | Status |
 | --- | --- | --- | --- | --- |
-| H | REFRESH how-to-write-a-construction-invoice (or new post) for "contractor invoice template" / "construction invoice template" | refresh / template | KP 2026-11-29: 1K-10K each; post ranks 65 (17 impr); check intent before a new post | todo |
+| H | REFRESH how-to-write-a-construction-invoice (or new post) for "contractor invoice template" / "construction invoice template" | refresh / template | KP 2026-11-29: 1K-10K each; post ranks 65 (17 impr); check intent before a new post | done 2026-12-03 (metadata + question H2s); judge 12-09 |
 | H | REFRESH lien-waivers-explained for "lien waiver form" | refresh | KP 2026-11-29: lien waiver / lien waiver form 1K-10K each | todo |
 | M | REFRESH time-and-materials-vs-fixed-price-contract for "fixed price vs time and material" | refresh | GSC 2026-11-29: 31 impr at 48.8, page 72 impr at 40.9 | todo |
 | H | change order template (copyable, filled-in) | template | KP 2026-11-24: "change order template" 1K-10K; check overlap with change-order-form-guide (47 impr, pos 30.7): maybe refresh that post for this query instead | used 2026-11-26 |
@@ -49,7 +52,7 @@ Verify every fact (laws, numbers, product features) before writing. Legal and ta
 | H | subcontractor agreement: what to include (checklist) | template | KP: subcontractor agreement / contract 1K-10K each; not legal advice; app: subcontracts (Premium) | used 2026-11-26 |
 | H | certificate of completion (construction) template | template | KP: certificate of completion 1K-10K, construction variant 100-1K | used 2026-11-26 |
 | M | net 30 invoice: what it means for contractors | question | KP: net30 1K-10K, net 30 invoice 100-1K; "net 30 vs due on receipt" row below | used 2026-11-26 |
-| M | HVAC service call pricing: flat fee vs hourly | comparison / trade | KP: 100-1K (service call cost, average hvac service call cost); write for HVAC contractors, no invented prices | todo |
+| M | HVAC service call pricing: flat fee vs hourly | comparison / trade | KP: 100-1K (service call cost, average hvac service call cost); write for HVAC contractors, no invented prices | used 2026-12-03 |
 | M | HVAC invoice template | template / trade | KP: 100-1K; model: free-electrical-invoice-template | used 2026-11-29 |
 | M | bid proposal / contractor bid template | template | KP: 100-1K each; link estimate-vs-quote-vs-bid | used 2026-11-29 |
 | H | REFRESH how-to-calculate-job-profit-margin for "markup vs margin" | refresh | KP: markup vs margin 1K-10K; post ranks ~60 for "job margin" (54 impr) | done 2026-11-29 (metadata + question H2s); judge 12-05 |
@@ -71,8 +74,8 @@ Verify every fact (laws, numbers, product features) before writing. Legal and ta
 | H | how to estimate a painting job (labor, materials, prep) | how-to / trade | method + worked example, no invented rates | used 2026-11-20 |
 | H | how to estimate a roofing job (squares, waste, tear-off) | how-to / trade | link /for/roofers | used 2026-11-22 |
 | H | how to estimate a deck / fence / landscaping job | how-to / trade | deck used 2026-11-24; fence, landscaping todo | todo |
-| H | HVAC service call pricing: flat rate vs hourly | comparison / trade | link /for/hvac | todo |
-| M | free HVAC / roofing / painting / landscaping / handyman invoice template (one per trade) | template | model: free-plumbing-invoice-template; KP 2026-11-29: each 100-1K | HVAC, roofing, handyman used 2026-11-29; painting, landscaping todo |
+| H | HVAC service call pricing: flat rate vs hourly | comparison / trade | link /for/hvac | used 2026-12-03 |
+| M | free HVAC / roofing / painting / landscaping / handyman invoice template (one per trade) | template | model: free-plumbing-invoice-template; KP 2026-11-29: each 100-1K | HVAC, roofing, handyman used 2026-11-29; painting, landscaping used 2026-12-03 |
 | M | how to set your labor rate (burden, overhead, billable hours) | how-to | formula and example | used 2026-11-20 |
 | M | how much markup to put on materials | question | markup vs margin link, no fixed "right" number | todo |
 | M | retainage explained for subcontractors | question | KP 1K-10K | used 2026-11-24 |
@@ -90,6 +93,39 @@ Verify every fact (laws, numbers, product features) before writing. Legal and ta
 | L | how to write a change order for a handyman job (example) | how-to / trade | | todo |
 
 ## Daily entries
+
+### 2026-12-03 (published: 3 articles + 2 improvements + data review)
+Usage at start: weekly 2% (all models), Fable weekly 0%, no 5-hour window reported (information only). No entries for
+2026-11-30 to 2026-12-02: the 12-02 run committed painting-invoice-template and landscaping-invoice-template locally and
+left hvac-service-call-pricing written but uncommitted, then stopped without pushing or logging. Today's run checked the
+HVAC draft (lint OK; changed "Pay now button" to "your own payment link" to match for-hvac.ts), committed it and
+published all three. Their `date` stays 2026-12-02 (the day they were written).
+Topics and volumes (Keyword Planner, US, English, read 2026-11-24/11-29): hvac service call pricing 100-1K; painting
+invoice template 100-1K; landscaping invoice template 100-1K.
+Only 3 new posts: Keyword Planner could not be reopened today (the click in Google Ads needed a browser approval that
+nobody answered in this unattended run), and every remaining topic with a known volume already has a post
+("construction invoice template", "lien waiver form") or overlaps one. A data-backed improvement was done instead of a
+thin 4th post.
+
+| # | Slug | Target query | Intent | URL | Live (Googlebot) | IndexNow | Google request | Bing |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | hvac-service-call-pricing | hvac service call pricing | comparison / trade | https://www.contractordocs.app/blog/hvac-service-call-pricing | 200, title, JSON-LD ok, in sitemap | HTTP 200 (82 URLs) | requested | IndexNow only (signed out) |
+| 2 | painting-invoice-template | painting invoice template | template | https://www.contractordocs.app/blog/painting-invoice-template | same | same | requested | IndexNow only |
+| 3 | landscaping-invoice-template | landscaping invoice template | template | https://www.contractordocs.app/blog/landscaping-invoice-template | same | same | requested | IndexNow only |
+
+Improved https://www.contractordocs.app/blog/free-electrical-invoice-template: title "Electrical Invoice Template (Free)
++ Electrician Samples", description, answer starts "An electrical invoice template (an electrician invoice template)",
+first H2 "What should an electrical invoice template include?", keywords, updated 2026-12-03 (because: 411 impressions,
+0 clicks, position 36.8; top query "electrical invoice template" 68 @44.6). Google request accepted (after one "Something
+went wrong" retry).
+Improved https://www.contractordocs.app/blog/how-to-write-a-construction-invoice: title "Construction Invoice Template:
+What to Include (+ Example)", description, answer starts with "A construction invoice template (or contractor invoice
+template)", 6 H2s as questions, keywords, updated 2026-12-03 (because: "construction invoice template" and "contractor
+invoice template" 1K-10K each, page ranked ~65). Google request: QUOTA EXCEEDED -> pending-index.
+Data review: `metrics/2026-12-03.md` (Google 28 days: 7 clicks, 3.96K impressions, CTR 0.2%, position 41.5; 76 pages
+indexed, 3 not indexed).
+Checks: lint, tsc, build, seo:check (82 pages) passed before each push. Pushes: 32b28db, f0ca1f0 (fast-forward).
+Bing: Webmaster Tools still shows the signed-out page (owner must sign in). IndexNow HTTP 200.
 
 ### 2026-11-29 (published: 4 articles + 1 improvement + data review)
 Usage at start: weekly 62% (all models), Fable weekly 0%, no 5-hour window reported (information only). No entries for
