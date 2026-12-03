@@ -3,7 +3,7 @@ import type { BlogPostContent } from '../types.ts';
 const post: BlogPostContent = {
   slug: 'how-to-write-a-construction-invoice',
   answer:
-    'A construction invoice should show your business details, a unique invoice number and date, the client and job address, line items that match the estimate, each signed change order, tax, deposits and prior payments, any retainage, the balance due and a calendar due date with how to pay. Send it the same day you finish the work or reach the milestone.',
+    'A construction invoice template (or contractor invoice template) should show your business details, a unique invoice number and date, the client and job address, line items that match the estimate, each signed change order, tax, deposits and prior payments, any retainage, the balance due and a calendar due date with how to pay. Send it the same day you finish the work or reach the milestone.',
   takeaways: [
     'Put a calendar due date on every invoice, not just “Net 30”.',
     'Use the same line-item wording as your estimate and list each signed change order on its own line.',
@@ -16,7 +16,7 @@ Construction invoices are also more involved than a store receipt. They point ba
 
 This guide walks through every field a contractor invoice needs, shows a worked example with simple numbers, explains progress billing and retainage, and ends with a checklist you can run before you hit send.
 
-## What a construction invoice has to do
+## What does a construction invoice have to do?
 
 A good invoice does four jobs at once:
 
@@ -27,7 +27,7 @@ A good invoice does four jobs at once:
 
 If a client can't answer "what is this for, how much, and by when" in under a minute, the invoice needs work.
 
-## Anatomy of a contractor invoice, field by field
+## What goes on a contractor invoice, field by field?
 
 ### Header: who, when and which number
 
@@ -72,7 +72,7 @@ Spell out the due date, the payment methods you accept, who checks should be mad
 | Balance due | One clear, bold number | Tells the client what to pay |
 | Payment methods | How and where to pay | Removes friction at the last step |
 
-## Worked example: a small remodel invoice
+## What does a filled-in construction invoice look like?
 
 Here's a hypothetical final invoice for a bathroom remodel. The numbers are round on purpose; use your own rates and your state's tax rules.
 
@@ -93,7 +93,7 @@ Here's a hypothetical final invoice for a bathroom remodel. The numbers are roun
 
 Look at what the client can see at a glance: what was done, what the extra was and when it was approved, that the deposit was credited, and the one number they need to pay.
 
-## Progress invoices and retainage
+## How do progress invoices and retainage work?
 
 On bigger jobs you won't wait until the end to bill. A progress invoice bills for the portion of the work completed during a period.
 
@@ -113,7 +113,7 @@ Some contracts, more often commercial ones, let the client hold back a percentag
 
 Keep a running total of retainage held, and send a separate invoice to release it once the conditions in your contract are met. Retainage is easy to forget, and it's often a big share of the profit on the job. For deposits and billing schedules, see [how contractors get paid faster](/blog/how-contractors-get-paid-faster).
 
-## When and how to send it
+## When and how should you send a construction invoice?
 
 - **Send it the same day** you reach the milestone or finish the job. Every day you wait adds a day to when you get paid.
 - **Walk the job first** on final invoices. A client who has just approved the work pays faster than one who gets a bill before seeing it.
@@ -121,7 +121,7 @@ Keep a running total of retainage held, and send a separate invoice to release i
 - **Send it to the person who pays.** On commercial work that's usually accounts payable, not the site superintendent.
 - **Include lien waivers when asked.** Many GCs, lenders and owners won't release payment without one. Our guide to [lien waivers](/blog/lien-waivers-explained) explains which type to send.
 
-## Common invoicing mistakes
+## Which invoicing mistakes cost contractors money?
 
 - **Vague descriptions.** "Work completed: $8,000" invites a phone call and a delay.
 - **No due date.** Without one, your invoice drifts to the bottom of the pile.

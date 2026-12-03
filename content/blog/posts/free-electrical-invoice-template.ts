@@ -3,7 +3,7 @@ import type { BlogPostContent } from '../types.ts';
 const post: BlogPostContent = {
   slug: 'free-electrical-invoice-template',
   answer:
-    'An electrician invoice template should show your business name, contact details and license number where your state requires it, a unique invoice number and date, the client and job address, any permit number, itemized labor and materials (or a flat rate per task), tax as your state requires, deposits and prior payments, the balance due, a calendar due date and how to pay. Build one free with an invoice generator, then download the PDF from a free account.',
+    'An electrical invoice template (an electrician invoice template) should show your business name and license number where your state requires it, a unique invoice number and date, the client and job address, any permit number, itemized labor and materials (or a flat rate per task), tax as your state requires, deposits and prior payments, the balance due, a calendar due date and how to pay. Build one free with an invoice generator, then download the PDF from a free account.',
   takeaways: [
     'Put your license number on the invoice wherever your state or city requires it on business documents.',
     'Itemize materials an inspector or homeowner would recognize: breakers, devices, wire by the foot, fixtures.',
@@ -14,7 +14,7 @@ const post: BlogPostContent = {
 
 If you only need the template, the free [invoice generator](/invoice-generator) builds a professional invoice in your browser with totals and tax calculated. Preview it free without an account; when it looks right, create it in ContractorDocs (free plan) and everything you typed opens in the editor, ready to download as a PDF and send.
 
-## What should an electrician invoice include?
+## What should an electrical invoice template include?
 
 | Field | What to write | Why it matters |
 | --- | --- | --- |
