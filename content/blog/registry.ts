@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'hvac-service-call-pricing',
+    title: 'HVAC Service Call Pricing: Flat Rate vs Hourly',
+    description: 'How to price an HVAC service call: build the fee from your own truck-hour cost, when flat rate or hourly fits, a worked example and what the invoice should show.',
+    date: '2026-12-02',
+    updated: '2026-12-02',
+    author: AUTHOR,
+    category: 'Estimating & Profit',
+    readingTime: 6,
+    keywords: ['hvac service call pricing', 'hvac service call cost', 'hvac flat rate vs hourly', 'hvac diagnostic fee'],
+    related: ['hvac-invoice-template', 'how-to-set-your-contractor-labor-rate', 'time-and-materials-vs-fixed-price-contract'],
+  },
+  {
     slug: 'painting-invoice-template',
     title: 'Painting Invoice Template (Free, With Examples)',
     description: 'A copyable painting invoice template with the fields to include, an interior repaint example with a change order and deposit, a touch-up example and a checklist.',
