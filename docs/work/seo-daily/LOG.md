@@ -6,16 +6,15 @@
   timer run had skipped: weekly usage at 90%).
 - METHOD CHANGED 2026-11-24 (owner): data-first topics (Search Console + Keyword Planner volumes), SERP check, one post
   at a time, 1-2 page improvements every day. See "The method" at the top of DAILY_PROCEDURE.md.
-- Posts live from this routine: 31 (20 up to 2026-11-24 + 4 on 2026-11-26 + 4 on 2026-11-29 + 3 on 2026-12-03). Posts before it: 24. Registry order = newest first.
-- Last data review: 2026-12-03 (`metrics/2026-12-03.md`, Google only; Bing signed out). Next review due 2026-12-06.
-- Pending Google indexing requests (pending-index): https://www.contractordocs.app/blog/how-to-write-a-construction-invoice
-  (quota exceeded on 2026-12-03 after 4 accepted requests; request it first next run).
-- Keyword Planner (2026-12-03): clicking inside Google Ads asked for a browser approval that nobody answered in the
-  unattended run. Backlog volumes are from 2026-11-29; the backlog has no unused topic with a known volume left, so the
-  next run should try Keyword Planner first (seeds: material markup, fence estimate, landscaping estimate, final
-  walkthrough checklist, construction schedule template, late fee invoice, sales tax on labor).
-- BING SIGNED OUT (2026-11-29, still on 2026-12-03): Bing Webmaster Tools shows its signed-out page in the owner's
-  Chrome. Owner must sign in again. Until then IndexNow (scripts/indexnow-ping.ts) covers Bing submissions.
+- Posts live from this routine: 35 (20 up to 2026-11-24 + 4 on 2026-11-26 + 4 on 2026-11-29 + 3 on 2026-12-03 + 4 on 2026-12-15). Posts before it: 24. Registry order = newest first.
+- Last data review: 2026-12-15 (`metrics/2026-12-15.md`, Google + Bing). Next review due 2026-12-18.
+- NO RUNS 2026-12-04 to 2026-12-14 (nothing on origin/main or the branch for those days; the timer did not produce a run).
+- Pending Google indexing requests (pending-index): https://www.contractordocs.app/blog/lien-waivers-explained
+  (quota exceeded on 2026-12-15 after 6 accepted requests; request it first next run).
+- Keyword Planner works (2026-12-15): Tools > Keyword Planner > "Get search volume and forecasts" with a keyword list,
+  then set the location to United States (it starts on Morocco). It creates a draft plan; that is fine (no campaign, no
+  payment). Volumes read today are in `metrics/2026-12-15.md` and the backlog.
+- Bing Webmaster Tools is SIGNED IN again (2026-12-15): Submit URLs worked (6 URLs).
 - Unpublished work waiting on branch `seo-daily`: none (everything is on origin/main).
 - Google quota tip: run the Google requests BEFORE ~20:00 local, or at least before the Framitor job reaches its
   indexing step, because both share the account's daily quota.
@@ -44,8 +43,12 @@ Verify every fact (laws, numbers, product features) before writing. Legal and ta
 
 | Rating | Working title / target query | Intent | Notes | Status |
 | --- | --- | --- | --- | --- |
+| H | construction schedule template | template | KP 12-15: 100-1K (High competition); app has only a basic job calendar: be honest | todo |
+| M | plumbing scope of work template | template / trade | GSC 12-15: 31 impr @23.7 on the general scope post; KP 10-100; maybe electrical/HVAC scope variants later | todo |
+| M | REFRESH past-due-invoice-letter for "past due invoice letter" / "past due notice" | refresh | GSC 12-15: 352 impr @18.8, 0 clicks | done 2026-12-15; judge 12-21 |
+| H | contractor receipt template | template | KP 12-15: 100-1K; GSC handyman receipt template 36 impr | used 2026-12-15 |
 | H | REFRESH how-to-write-a-construction-invoice (or new post) for "contractor invoice template" / "construction invoice template" | refresh / template | KP 2026-11-29: 1K-10K each; post ranks 65 (17 impr); check intent before a new post | done 2026-12-03 (metadata + question H2s); judge 12-09 |
-| H | REFRESH lien-waivers-explained for "lien waiver form" | refresh | KP 2026-11-29: lien waiver / lien waiver form 1K-10K each | todo |
+| H | REFRESH lien-waivers-explained for "lien waiver form" | refresh | KP 2026-11-29: lien waiver / lien waiver form 1K-10K each | done 2026-12-15 (metadata + question H2s); judge 12-21 |
 | M | REFRESH time-and-materials-vs-fixed-price-contract for "fixed price vs time and material" | refresh | GSC 2026-11-29: 31 impr at 48.8, page 72 impr at 40.9 | todo |
 | H | change order template (copyable, filled-in) | template | KP 2026-11-24: "change order template" 1K-10K; check overlap with change-order-form-guide (47 impr, pos 30.7): maybe refresh that post for this query instead | used 2026-11-26 |
 | H | construction proposal template | template | KP: 1K-10K; distinct from scope of work and estimate template; link estimate-vs-quote-vs-bid | used 2026-11-26 |
@@ -73,7 +76,7 @@ Verify every fact (laws, numbers, product features) before writing. Legal and ta
 | H | cost-plus contract explained for small contractors | comparison | KP 1K-10K | used 2026-11-24 |
 | H | how to estimate a painting job (labor, materials, prep) | how-to / trade | method + worked example, no invented rates | used 2026-11-20 |
 | H | how to estimate a roofing job (squares, waste, tear-off) | how-to / trade | link /for/roofers | used 2026-11-22 |
-| H | how to estimate a deck / fence / landscaping job | how-to / trade | deck used 2026-11-24; fence, landscaping todo | todo |
+| H | how to estimate a deck / fence / landscaping job | how-to / trade | deck used 2026-11-24; KP 12-15: fence estimate 1K-10K, landscaping estimate 100-1K | used 2026-12-15 |
 | H | HVAC service call pricing: flat rate vs hourly | comparison / trade | link /for/hvac | used 2026-12-03 |
 | M | free HVAC / roofing / painting / landscaping / handyman invoice template (one per trade) | template | model: free-plumbing-invoice-template; KP 2026-11-29: each 100-1K | HVAC, roofing, handyman used 2026-11-29; painting, landscaping used 2026-12-03 |
 | M | how to set your labor rate (burden, overhead, billable hours) | how-to | formula and example | used 2026-11-20 |
@@ -82,17 +85,53 @@ Verify every fact (laws, numbers, product features) before writing. Legal and ta
 | M | progress billing / schedule of values step by step | how-to | | used 2026-11-22 |
 | M | net 30 vs due on receipt for contractors | question | | todo |
 | M | how to take job-site photos that protect you (before, during, after) | checklist | | used 2026-11-24 |
-| M | final walkthrough checklist and certificate of completion | template | | todo |
+| M | final walkthrough checklist (client walkthrough before final payment) | template | KP 12-15: 100-1K; check overlap with punch list, closeout and certificate of completion posts | todo |
 | M | how to schedule multiple jobs and crews | how-to | | todo |
 | M | how to track leftover materials and tools (small contractor inventory) | how-to | | todo |
 | M | do contractors charge sales tax on labor and materials | question | varies by state; point to state tax office; no invented rates | todo |
-| M | late fee clause wording for contractor invoices | template | legal caution | todo |
+| M | late fee clause wording for contractor invoices | template | KP 12-15: late fee on invoice 100-1K | used 2026-12-15 |
 | M | contractor quote request form: what to ask before you bid | template | | todo |
 | L | free invoice generator vs invoicing software for contractors | comparison | | todo |
 | L | how to turn a phone call into an estimate in 10 minutes | how-to | AI assistant angle | todo |
 | L | how to write a change order for a handyman job (example) | how-to / trade | | todo |
 
 ## Daily entries
+
+### 2026-12-15 (published: 4 articles + 2 improvements + data review)
+Usage at start: weekly 69% (all models), Fable weekly 0%, no 5-hour window reported (information only). No runs from
+2026-12-04 to 2026-12-14 (nothing unpublished was waiting; the review due 12-06 was done today).
+Topics and volumes (Keyword Planner, US, read today): fence estimate 1K-10K; contractor receipt template 100-1K (plus
+Search Console "handyman receipt template" 36 impr @44.6, "handyman bill template" 16); late fee on invoice 100-1K;
+landscaping estimate 100-1K.
+SERP check (WebSearch, summaries only): all four are vendor pages (Jobber, Houzz Pro, JobNimbus, InvoiceOwl; Bill.com,
+Smallpdf, Invoice2go, InvoiceFly; Wise, FreshBooks, QuickBooks, Hiveage; Houzz Pro, Joist, Connecteam). Ours add worked
+examples whose numbers add up (150-ft fence with picket math, deposit/final/cash receipts, monthly late-fee table with a
+part payment, front-bed renovation with cubic-yard math plus a maintenance contract), copyable wording and checklists.
+Product claims checked: receipt fields and payment methods (components/forms/documentFields.ts), Mark as paid creates
+the receipt (for-handyman, for-plumbers), "Add late-fee wording" button in setup (components/setup/SetupSteps.tsx; the app
+does not calculate late fees), reminders at due date + 7 + 14 days (for-electricians), Quick measure and repeating
+invoices (for-landscapers), Measure button (deck post).
+
+| # | Slug | Target query | Intent | URL | Live (Googlebot) | IndexNow | Google request | Bing |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | how-to-estimate-a-fence-job | fence estimate | how-to / trade | https://www.contractordocs.app/blog/how-to-estimate-a-fence-job | 200, title, JSON-LD ok, in sitemap | HTTP 200 | requested | submitted |
+| 2 | contractor-receipt-template | contractor receipt template | template | https://www.contractordocs.app/blog/contractor-receipt-template | same | HTTP 200 | requested | submitted |
+| 3 | late-fee-on-invoice | late fee on invoice | question / template | https://www.contractordocs.app/blog/late-fee-on-invoice | same | HTTP 200 | requested | submitted |
+| 4 | how-to-estimate-a-landscaping-job | landscaping estimate | how-to / trade | https://www.contractordocs.app/blog/how-to-estimate-a-landscaping-job | same | HTTP 200 | requested | submitted |
+
+Improved https://www.contractordocs.app/blog/past-due-invoice-letter-templates-for-contractors: title "Past Due Invoice
+Letter: 3 Templates, Friendly to Final", description, answer starts "A past due invoice letter is", 7 H2s as questions,
+new section on 60/90 days past due letters, link to the late fee post, updated 2026-12-15 (because: 352 impressions,
+0 clicks, position 18.8; "past due invoice letter" 79 @24.3, "past due notice" 22 @12.2). Google request accepted.
+Improved https://www.contractordocs.app/blog/lien-waivers-explained: title "Lien Waiver Form: The 4 Types and When to Sign
+Each", description, answer, keywords, 5 H2s as questions, updated 2026-12-15 (because: "lien waiver form" 1K-10K).
+Google request: QUOTA EXCEEDED -> pending-index.
+Also requested: https://www.contractordocs.app/blog/how-to-write-a-construction-invoice (pending from 12-03; it is indexed).
+Related lists: deck estimate -> fence; handyman invoice -> receipt; net 30 -> late fee; landscaping invoice -> landscaping estimate.
+Data review: `metrics/2026-12-15.md` (Google 28 days: 15 clicks, 8.36K impressions, CTR 0.2%, position 40.6; 80 pages
+indexed, 2 discovered; Bing: 1 click, 128 impressions).
+Checks: lint, tsc, build and seo:check (83 -> 86 pages) passed before every push. Pushes: fbe788d, 87efc96, 3836c62,
+438f21c, e7d74c2 (fast-forward). Google: 6 accepted, quota on the 7th. Bing: Submit URLs 6 URLs, success.
 
 ### 2026-12-03 (published: 3 articles + 2 improvements + data review)
 Usage at start: weekly 2% (all models), Fable weekly 0%, no 5-hour window reported (information only). No entries for
