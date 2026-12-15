@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'late-fee-on-invoice',
+    title: 'Late Fee on Invoice: Wording, Amounts and Rules',
+    description: 'How to put a late fee on an invoice: when it holds up, flat fee vs monthly percentage, a worked calculation, wording for contracts and invoices, and a checklist.',
+    date: '2026-12-15',
+    updated: '2026-12-15',
+    author: AUTHOR,
+    category: 'Invoicing & Payments',
+    readingTime: 5,
+    keywords: ['late fee on invoice', 'invoice late fee wording', 'how to charge late fees on invoices', 'contractor late fee'],
+    related: ['net-30-invoice-for-contractors', 'past-due-invoice-letter-templates-for-contractors', 'how-contractors-get-paid-faster'],
+  },
+  {
     slug: 'contractor-receipt-template',
     title: 'Contractor Receipt Template (Free, With Examples)',
     description: 'A copyable contractor receipt template with the fields to include, filled-in deposit, final payment and handyman cash examples, numbering rules and a checklist.',
@@ -135,7 +147,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Invoicing & Payments',
     readingTime: 6,
     keywords: ['net 30 invoice', 'net 30 meaning', 'net 30 vs due on receipt', 'contractor payment terms', '2/10 net 30'],
-    related: ['past-due-invoice-letter-templates-for-contractors', 'how-to-write-a-construction-invoice', 'construction-payment-schedule-template'],
+    related: ['past-due-invoice-letter-templates-for-contractors', 'how-to-write-a-construction-invoice', 'construction-payment-schedule-template', 'late-fee-on-invoice'],
   },
   {
     slug: 'subcontractor-agreement-checklist',
