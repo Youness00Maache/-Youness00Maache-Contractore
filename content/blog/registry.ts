@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'how-to-estimate-a-landscaping-job',
+    title: 'How to Estimate a Landscaping Job (With Examples)',
+    description: 'How to write a landscaping estimate: measure beds, convert to cubic yards, price plants and labor from crew-hours, add removal and profit, plus a maintenance example.',
+    date: '2026-12-15',
+    updated: '2026-12-15',
+    author: AUTHOR,
+    category: 'Estimating & Profit',
+    readingTime: 5,
+    keywords: ['landscaping estimate', 'how to estimate a landscaping job', 'landscape estimate', 'how to price landscaping jobs'],
+    related: ['landscaping-invoice-template', 'how-to-set-your-contractor-labor-rate', 'how-to-estimate-a-fence-job'],
+  },
+  {
     slug: 'late-fee-on-invoice',
     title: 'Late Fee on Invoice: Wording, Amounts and Rules',
     description: 'How to put a late fee on an invoice: when it holds up, flat fee vs monthly percentage, a worked calculation, wording for contracts and invoices, and a checklist.',
@@ -87,7 +99,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Invoicing & Payments',
     readingTime: 6,
     keywords: ['landscaping invoice template', 'lawn care invoice template', 'landscaping invoice example', 'landscaper invoice'],
-    related: ['handyman-invoice-template', 'how-much-deposit-can-a-contractor-ask-for', 'net-30-invoice-for-contractors'],
+    related: ['handyman-invoice-template', 'how-much-deposit-can-a-contractor-ask-for', 'net-30-invoice-for-contractors', 'how-to-estimate-a-landscaping-job'],
   },
   {
     slug: 'contractor-bid-template',
