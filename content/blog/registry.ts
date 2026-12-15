@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'how-to-estimate-a-fence-job',
+    title: 'How to Estimate a Fence Job: Posts, Gates and Labor',
+    description: 'How to estimate a fence job: measure the runs, count posts, rails, pickets and concrete, price gates and tear-out, then labor and profit, with a worked example.',
+    date: '2026-12-15',
+    updated: '2026-12-15',
+    author: AUTHOR,
+    category: 'Estimating & Profit',
+    readingTime: 7,
+    keywords: ['fence estimate', 'how to estimate a fence job', 'how to bid a fence job', 'fence post calculation'],
+    related: ['how-to-estimate-a-deck-job', 'how-to-set-your-contractor-labor-rate', 'good-better-best-pricing-for-contractors'],
+  },
+  {
     slug: 'hvac-service-call-pricing',
     title: 'HVAC Service Call Pricing: Flat Rate vs Hourly',
     description: 'How to price an HVAC service call: build the fee from your own truck-hour cost, when flat rate or hourly fits, a worked example and what the invoice should show.',
@@ -231,7 +243,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Estimating & Profit',
     readingTime: 7,
     keywords: ['how to estimate a deck job', 'deck estimate', 'how to price a deck', 'deck material takeoff'],
-    related: ['how-to-estimate-a-roofing-job', 'construction-estimate-template', 'how-to-set-your-contractor-labor-rate'],
+    related: ['how-to-estimate-a-roofing-job', 'construction-estimate-template', 'how-to-set-your-contractor-labor-rate', 'how-to-estimate-a-fence-job'],
   },
   {
     slug: 'progress-billing-schedule-of-values-for-contractors',
