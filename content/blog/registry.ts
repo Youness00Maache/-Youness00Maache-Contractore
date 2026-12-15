@@ -20,7 +20,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'how-to-estimate-a-landscaping-job',
     title: 'How to Estimate a Landscaping Job (With Examples)',
-    description: 'How to write a landscaping estimate: measure beds, convert to cubic yards, price plants and labor from crew-hours, add removal and profit, plus a maintenance example.',
+    description: 'How to write a landscaping estimate: measure beds, convert to cubic yards, price plants and labor from crew-hours, add removal and profit, with two examples.',
     date: '2026-12-15',
     updated: '2026-12-15',
     author: AUTHOR,
@@ -32,7 +32,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   {
     slug: 'late-fee-on-invoice',
     title: 'Late Fee on Invoice: Wording, Amounts and Rules',
-    description: 'How to put a late fee on an invoice: when it holds up, flat fee vs monthly percentage, a worked calculation, wording for contracts and invoices, and a checklist.',
+    description: 'How to put a late fee on an invoice: when it holds up, flat fee vs monthly percentage, a worked calculation, wording for contracts and invoices and a checklist.',
     date: '2026-12-15',
     updated: '2026-12-15',
     author: AUTHOR,
@@ -391,14 +391,14 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   },
   {
     slug: 'past-due-invoice-letter-templates-for-contractors',
-    title: 'Past-Due Invoice Letter Templates for Contractors',
-    description: 'Three copy-and-paste past-due invoice letters for contractors: friendly, firm and final, with a send schedule, wording tips and a checklist before you send.',
+    title: 'Past Due Invoice Letter: 3 Templates, Friendly to Final',
+    description: 'Past due invoice letter templates for contractors: a friendly reminder, a firm past due notice and a final notice, when to send each, plus a 90-day plan.',
     date: '2026-11-17',
-    updated: '2026-11-17',
+    updated: '2026-12-15',
     author: AUTHOR,
     category: 'Invoicing & Payments',
     readingTime: 8,
-    keywords: ['past due invoice letter template', 'payment reminder email for contractors', 'overdue invoice reminder', 'final notice for unpaid invoice'],
+    keywords: ['past due invoice letter', 'past due notice', 'past due invoice letter template', 'payment reminder email for contractors', 'overdue invoice reminder'],
     related: ['what-to-do-when-a-client-wont-pay-a-contractor', 'how-to-write-a-construction-invoice', 'net-30-invoice-for-contractors'],
   },
   {

@@ -3,7 +3,7 @@ import type { BlogPostContent } from '../types.ts';
 const post: BlogPostContent = {
   slug: 'past-due-invoice-letter-templates-for-contractors',
   answer:
-    'Use three letters in order: a friendly reminder the day an invoice is late, a firm notice about a week later that restates the terms, and a final notice that sets a clear deadline. Each one should name the job, the invoice number, the amount and how to pay. Copy the templates below, fill in the brackets and keep every letter factual.',
+    'A past due invoice letter is a written reminder that an invoice is unpaid after its due date. Use three in order: a friendly reminder the day it is late, a firm notice about a week later that restates the terms, and a final notice that sets a clear deadline. Each one names the job, the invoice number, the amount and how to pay.',
   takeaways: [
     'Three stages cover almost every late invoice: friendly, firm and final.',
     'Every letter needs the same five facts: job, invoice number, amount, due date and how to pay.',
@@ -16,7 +16,7 @@ Below are three past-due invoice templates for contractors, plus a schedule for 
 
 > **Not legal advice:** These are general templates for US contractors, not legal advice. Late fees, notice rules and collection steps vary by state. If a balance is large or a deadline is close, talk to a construction attorney before you threaten any legal step.
 
-## When to send each reminder
+## When should you send a past due letter?
 
 A fixed schedule makes reminders routine. When every invoice gets the same follow-up, the client reads it as process, not pressure. Here is a common rhythm; change the days to match your payment terms.
 
@@ -29,7 +29,7 @@ A fixed schedule makes reminders routine. When every invoice gets the same follo
 
 If the invoice is still unpaid after the final notice, the next step is a conversation with an attorney or one of the options in our guide on [what to do when a client won't pay](/blog/what-to-do-when-a-client-wont-pay-a-contractor).
 
-## What every letter must include
+## What should a past due invoice letter include?
 
 Whatever the tone, a payment letter that works has the same five facts at the top, so the client never has to hunt:
 
@@ -41,7 +41,7 @@ Whatever the tone, a payment letter that works has the same five facts at the to
 
 Attach the invoice again every time. A client who has to dig through email for the original will put it off. If your invoice includes a pay link, put it in the first line of the message, not the last. Our [invoice guide](/blog/how-to-write-a-construction-invoice) covers what a clear, hard-to-dispute invoice contains.
 
-## Template 1: Friendly reminder (day it is due or one day late)
+## Template 1: Friendly past due reminder (day it is due or one day late)
 
 Use this when the invoice has just come due. Most of the time it is forgetfulness, so keep it light.
 
@@ -60,7 +60,7 @@ Thanks again for the work on [job name]. It's been a pleasure.
 
 Why it works: it assumes good faith, gives one clear action and invites questions, which surfaces disputes early.
 
-## Template 2: Firm notice (about 7 days late)
+## Template 2: Firm past due notice (about 7 days late)
 
 Use this when the friendly reminder got no reply or a vague promise. The tone shifts from warm to businesslike, and it restates the agreement.
 
@@ -81,7 +81,7 @@ Pay here: [link or instructions]
 
 Why it works: it points to the agreed terms rather than to your feelings, and it asks for a specific date. A date you can quote later is worth far more than "soon".
 
-## Template 3: Final notice (14 to 21 days late)
+## Template 3: Final notice before further steps (14 to 21 days late)
 
 Use this once you have a record of two earlier attempts. Keep it calm and exact; this letter may be read by an attorney later.
 
@@ -102,7 +102,7 @@ I would much prefer to resolve this directly. You can reach me at [phone] to dis
 
 Why it works: it lists your earlier attempts, sets one deadline and names consequences you really would use. Do not threaten anything you will not or cannot do.
 
-## Wording tips that keep letters effective
+## How do you word a past due letter so it gets paid?
 
 A few small choices change how a letter lands:
 
@@ -113,7 +113,7 @@ A few small choices change how a letter lands:
 - **Offer a way out.** If cash is tight, invite a short written payment plan with dates.
 - **Read it aloud.** If you would not say a line to the client's face, cut it.
 
-## Phone and text versions
+## Can you send a past due notice by text?
 
 Sometimes a text gets answered faster than an email. Keep it to a sentence or two and follow up in writing:
 
@@ -130,6 +130,10 @@ The hardest part is not the wording but sending them on time. Two simple options
 2. **Automate it:** use software that sends reminders for you. In ContractorDocs you can switch on automatic reminders for unpaid invoices, sent from your own Gmail, on the due date and at 7 and 14 days after. They stop once the invoice is paid. You still decide the wording and which clients get them; see [features](/features#gmail) for how email works.
 
 If you want to build the invoice itself first, the free [invoice generator](/invoice-generator) lets you add line items, tax, deposits and your payment terms.
+
+## What about a 60 or 90 days past due letter?
+
+If an invoice is still unpaid 60 or 90 days after the due date, the friendly stage is over. Send the final notice (Template 3) if you have not yet, with a firm date, and then decide on the next step instead of sending more letters: a payment plan in writing, a lien or other notice if your state allows it and its deadlines have not passed, or small claims. Lien deadlines can run from the last day of work, so do not let a 90-day letter be the first time you look at them. [What to do when a client won't pay](/blog/what-to-do-when-a-client-wont-pay-a-contractor) covers those steps, and [late fees on invoices](/blog/late-fee-on-invoice) explains when a late charge can be added.
 
 ## Checklist before you send any reminder
 
