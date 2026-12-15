@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'contractor-receipt-template',
+    title: 'Contractor Receipt Template (Free, With Examples)',
+    description: 'A copyable contractor receipt template with the fields to include, filled-in deposit, final payment and handyman cash examples, numbering rules and a checklist.',
+    date: '2026-12-15',
+    updated: '2026-12-15',
+    author: AUTHOR,
+    category: 'Invoicing & Payments',
+    readingTime: 5,
+    keywords: ['contractor receipt template', 'handyman receipt template', 'construction receipt', 'receipt for contractor payment'],
+    related: ['handyman-invoice-template', 'how-much-deposit-can-a-contractor-ask-for', 'estimate-vs-invoice-difference'],
+  },
+  {
     slug: 'how-to-estimate-a-fence-job',
     title: 'How to Estimate a Fence Job: Posts, Gates and Labor',
     description: 'How to estimate a fence job: measure the runs, count posts, rails, pickets and concrete, price gates and tear-out, then labor and profit, with a worked example.',
@@ -87,7 +99,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Invoicing & Payments',
     readingTime: 6,
     keywords: ['handyman invoice template', 'handyman invoice', 'handyman invoice example', 'handyman invoice sample'],
-    related: ['estimate-vs-invoice-difference', 'how-to-set-your-contractor-labor-rate', 'how-contractors-get-paid-faster'],
+    related: ['estimate-vs-invoice-difference', 'how-to-set-your-contractor-labor-rate', 'how-contractors-get-paid-faster', 'contractor-receipt-template'],
   },
   {
     slug: 'roofing-invoice-template',
