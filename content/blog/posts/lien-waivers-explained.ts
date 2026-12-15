@@ -3,7 +3,7 @@ import type { BlogPostContent } from '../types.ts';
 const post: BlogPostContent = {
   slug: 'lien-waivers-explained',
   answer:
-    'A lien waiver is a document in which a contractor or supplier gives up some or all of its lien rights in exchange for payment. A conditional waiver takes effect only when you are paid; an unconditional waiver generally takes effect when you sign it, so never sign an unconditional waiver until the payment has cleared, and check whether your state requires specific forms.',
+    'A lien waiver (or lien waiver form) is a document in which a contractor or supplier gives up some or all of its lien rights in exchange for payment. A conditional waiver takes effect only when you are paid; an unconditional waiver generally takes effect when you sign it, so never sign an unconditional waiver until the payment has cleared, and check whether your state requires specific forms.',
   takeaways: [
     'A conditional waiver takes effect only when you are paid; an unconditional waiver generally takes effect when you sign it.',
     'Never sign an unconditional waiver until the payment has actually cleared.',
@@ -16,7 +16,7 @@ This guide explains in plain English what a lien waiver is, the four common type
 
 > **Not legal advice:** This article is general information for US contractors, not legal advice. Lien and lien waiver rules vary significantly from state to state, including forms, notices and deadlines. Before you rely on any of this for a real job, check your state's rules and talk to a construction attorney.
 
-## Liens and lien waivers, in plain English
+## What is a lien waiver?
 
 ### What is a mechanics lien?
 
@@ -35,7 +35,7 @@ You'll usually see lien waivers:
 - From your own subcontractors and suppliers, if you're the general contractor
 - At a sale or refinance, when a title company is involved
 
-## The four common types of lien waivers
+## What are the four types of lien waiver forms?
 
 Most lien waivers are defined by two questions. Is the waiver **conditional** on payment, or **unconditional**? Does it cover a **progress** payment or the **final** payment?
 
@@ -58,13 +58,13 @@ A **progress** (or partial) waiver covers work through a specific date or a spec
 
 A **final** waiver covers the whole job. Once it's effective, you generally can't file a lien for anything on that project, including extras you forgot to bill.
 
-### Statutory forms vs. "any form" states
+### Does your state require a specific lien waiver form?
 
 Some states require lien waivers to follow exact statutory wording, and a waiver that doesn't match may not be valid. Other states let the parties use any form that meets general requirements. Some states also call for notarization or other formalities.
 
 So don't assume a template you found online, or one a GC used in another state, is right for your project. Find out whether your state has required forms (your state legislature's website, your licensing board and construction trade associations are good starting points), and have a construction attorney review the forms you plan to use regularly.
 
-## Which waiver to sign, and when
+## Which lien waiver should you sign, and when?
 
 Here's a typical sequence on a job with progress payments:
 
@@ -86,7 +86,7 @@ You're a subcontractor on a $50,000 job. Draw #2 is $12,000 for work through May
 
 For billing the draw itself, see [how to write a construction invoice](/blog/how-to-write-a-construction-invoice), which covers progress billing and retainage.
 
-## What to check before you sign any waiver
+## What should you check on a lien waiver form before signing?
 
 - **Amount:** it matches the payment you're receiving, not the contract total.
 - **Through date:** it matches the billing period and doesn't reach into work you haven't been paid for.
@@ -96,7 +96,7 @@ For billing the draw itself, see [how to write a construction invoice](/blog/how
 - **Exceptions:** unpaid retainage, disputed extras, pending change orders and earlier unpaid invoices are listed, if the form allows it.
 - **Extra language:** watch for wording that releases "all claims", not just lien rights, or adds indemnity obligations. That goes beyond a normal lien waiver, so get legal advice before you sign.
 
-## If you're the GC: collecting waivers from subs and suppliers
+## How should a GC collect lien waivers from subs and suppliers?
 
 Owners and lenders often won't release a draw until you provide waivers from everyone below you. Build it into your process:
 

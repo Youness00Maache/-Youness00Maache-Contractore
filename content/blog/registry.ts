@@ -671,13 +671,14 @@ export const BLOG_POSTS: BlogPostMeta[] = [
   },
   {
     slug: 'lien-waivers-explained',
-    title: 'Lien Waivers Explained: A Plain-English Guide for US Contractors',
-    description: 'Conditional vs. unconditional, progress vs. final: what each type of lien waiver does, when to sign it, and the common mistakes that put payment at risk.',
+    title: 'Lien Waiver Form: The 4 Types and When to Sign Each',
+    description: 'Lien waiver forms explained: conditional vs unconditional, progress vs final, what to check before you sign, state form rules and the mistakes that cost payment.',
     date: PUBLISHED,
+    updated: '2026-12-15',
     author: AUTHOR,
     category: 'Invoicing & Payments',
     readingTime: 8,
-    keywords: ['lien waiver', 'conditional lien waiver', 'unconditional lien waiver', 'mechanics lien'],
+    keywords: ['lien waiver form', 'lien waiver', 'conditional lien waiver', 'unconditional lien waiver', 'mechanics lien'],
     related: ['how-contractors-get-paid-faster', 'how-to-write-a-construction-invoice', 'subcontractor-agreement-checklist'],
   },
   {
