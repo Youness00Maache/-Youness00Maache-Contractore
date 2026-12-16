@@ -3,7 +3,7 @@ import type { BlogPostContent } from '../types.ts';
 const post: BlogPostContent = {
   slug: 'e-signatures-for-contractors',
   answer:
-    'Yes. In the US, the federal ESIGN Act and state laws based on UETA generally give electronic signatures the same legal effect as ink for most business documents, including estimates, contracts and change orders. What makes one hold up is evidence: clear intent to sign, consent to sign electronically, an unchanged signed copy and a record of who signed and when.',
+    'Yes. Electronic contract signing is legal for most contractor documents in the US: the federal ESIGN Act and state laws based on UETA generally give e-signatures the same effect as ink on estimates, contracts and change orders. What makes an e-signed contract hold up is evidence: intent to sign, consent to sign electronically, an unchanged signed copy and a record of who signed and when.',
   takeaways: [
     'In the US, the federal ESIGN Act and state laws based on UETA generally give electronic signatures the same effect as ink for most business documents.',
     'What makes an e-signature hold up is evidence: clear intent to sign, agreement to do business electronically, an unchanged signed copy and a record of who signed and when.',
@@ -27,7 +27,7 @@ Together they mean that a typed name, a drawn signature on a screen or a click o
 
 What these laws do *not* do is make a bad contract good. If an estimate is missing terms your state requires for home improvement contracts, signing it electronically does not fix that. E-signatures change how a document is signed, not what it needs to say.
 
-## What the law generally looks for
+## What does the law look for in an e-signed contract?
 
 The details differ between ESIGN, each state's version of UETA and the type of document, but four ideas show up again and again.
 
@@ -40,7 +40,7 @@ The details differ between ESIGN, each state's version of UETA and the type of d
 
 For consumers (most homeowners), ESIGN adds extra consent and disclosure requirements in situations where a law requires information to be given to them in writing. If your residential contracts include required notices, this is a good reason to have an attorney look at your process once.
 
-## What makes an e-signature defensible
+## What makes an e-signed contract hold up?
 
 If a client ever says "I never signed that," the question becomes: what evidence do you have? Think like the person who has to decide.
 
@@ -64,7 +64,7 @@ Send the signed copy to the client and keep yours with the job file. A signature
 
 Some e-signature services offer detailed audit trails, identity verification or certificates. Those can matter for high-value or high-risk documents. For everyday estimates and change orders, a stored signature with name and time, an unchanged PDF and your message history cover the basics.
 
-## Which documents to e-sign (and which to check first)
+## Which construction documents can you e-sign?
 
 Here is a practical starting point. It is not a legal list; requirements vary by state and situation.
 
@@ -90,7 +90,7 @@ The federal law excludes some categories outright, such as wills and certain cou
 
 When in doubt, ask your attorney which of your documents can be signed electronically and which need a specific form.
 
-## A job-site workflow for estimates and change orders
+## How do you e-sign a contract from the job site?
 
 Here is a workflow that gets documents signed the same day without cutting corners.
 
@@ -115,7 +115,7 @@ Your crew opens a bathroom floor at 9:00 and finds a rotted subfloor section. By
 - [ ] Emails and messages around signatures kept
 - [ ] A short list of documents that need special forms, checked with your attorney
 
-## Common mistakes
+## What are common e-signature mistakes?
 
 - **Treating a text that says "OK" as a signed contract.** It may be useful evidence, but it is weak compared with a signed document.
 - **Signing for the client.** Never type or draw a signature on someone else's behalf, even if they tell you to.

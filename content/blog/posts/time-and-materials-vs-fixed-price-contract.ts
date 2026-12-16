@@ -3,7 +3,7 @@ import type { BlogPostContent } from '../types.ts';
 const post: BlogPostContent = {
   slug: 'time-and-materials-vs-fixed-price-contract',
   answer:
-    'Use a fixed price when you can define the job clearly and you have done similar work before, so the risk of a wrong guess is small. Use time and materials when hidden conditions or an unsettled scope make an honest fixed number impossible, and add a not-to-exceed cap if the client needs a budget limit.',
+    'Fixed price vs time and materials comes down to risk. Use a fixed price when you can define the job clearly and have done similar work before, so a wrong guess is unlikely. Use time and materials when hidden conditions or an unsettled scope make an honest fixed number impossible, and add a not-to-exceed cap if the client needs a budget limit.',
   takeaways: [
     'Fixed price moves the risk of a bad estimate to you; time and materials moves it to the client.',
     'The deciding question is how well the scope is known before work starts, not which model earns more.',
@@ -15,7 +15,7 @@ const post: BlogPostContent = {
 
 Which one depends entirely on how the contract was written. This guide compares the two pricing models from the contractor's side, shows the same job priced both ways, and gives you a simple test for picking one. Numbers below are examples only. Contract rules differ by state, and this is not legal advice.
 
-## The two models in one table
+## What is the difference between fixed price and time and materials?
 
 | | Fixed price (lump sum) | Time and materials (T&M) |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ Which one depends entirely on how the contract was written. This guide compares 
 
 Neither column is better in general. They answer different situations.
 
-## How each model makes or loses money
+## How does each model make or lose money?
 
 On a fixed price job, your profit is the price minus what the job really cost. Finish faster than estimated and you keep the difference. Run into extra hours that are not covered by a change order and they come out of your margin, hour by hour. Your skill at estimating is the business.
 
@@ -37,7 +37,7 @@ On a T&M job, your profit is built into the rate and the material markup. Every 
 
 If you are not sure what your hourly rate needs to be to make a T&M job profitable, start with [how to set your contractor labor rate](/blog/how-to-set-your-contractor-labor-rate).
 
-## Example: the same job priced both ways
+## What does the same job look like priced both ways?
 
 A small bathroom floor replacement. All figures are made-up examples.
 
@@ -58,7 +58,7 @@ Now the subfloor turns out to be rotten and adds 10 hours and $250 of material.
 
 The lesson: a fixed price is only as safe as its scope, its exclusions and its change process.
 
-## A simple test for choosing
+## When should you use fixed price vs time and materials?
 
 Answer these five questions about the job:
 
@@ -70,7 +70,7 @@ Answer these five questions about the job:
 
 Mostly yes: a fixed price is reasonable, and it usually wins more work because clients like a known number. Mostly no: T&M, or one of the hybrids below. If you have never done the job before, T&M or a capped T&M lets you learn what it really takes before you commit to a number next time.
 
-## Middle paths that small contractors use
+## Is there a middle ground, like a not-to-exceed cap?
 
 - Not-to-exceed (capped) T&M: you bill hours and materials, but the total cannot go above an agreed cap without a signed change. The client gets a budget limit, you get paid for actual work up to that point. Set the cap with enough room, because the risk above it is yours.
 - Fixed price with allowances: a fixed price for the defined work, plus allowance lines for things not yet chosen (for example tile at a stated amount per square foot). If the client picks something more expensive, the difference is billed.
@@ -79,7 +79,7 @@ Mostly yes: a fixed price is reasonable, and it usually wins more work because c
 
 Each of these depends on wording. Put the method in the estimate the client signs, not in a text message. If you present options, [good, better, best pricing](/blog/good-better-best-pricing-for-contractors) shows how to lay them out.
 
-## What to write in the estimate either way
+## What should the estimate say for each model?
 
 For a fixed price job:
 
