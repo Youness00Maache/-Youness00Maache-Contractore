@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'material-takeoff',
+    title: 'Material Takeoff: How to Do One for a Small Job (+ Examples)',
+    description: 'What a material takeoff is and how to do one: units, converting to purchase units, waste, a drywall and paint example, a concrete pad example and a checklist.',
+    date: '2026-12-16',
+    updated: '2026-12-16',
+    author: AUTHOR,
+    category: 'Estimating & Profit',
+    readingTime: 6,
+    keywords: ['material takeoff', 'how to do a material takeoff', 'construction takeoff', 'quantity takeoff'],
+    related: ['construction-estimate-template', 'material-log-job-costing', 'how-to-estimate-a-landscaping-job'],
+  },
+  {
     slug: 'final-walkthrough-checklist',
     title: 'Final Walkthrough Checklist for Contractors (Room by Room)',
     description: 'A contractor’s final walkthrough checklist: pre-walk, room-by-room checks, handling punch items, documents to hand over and the sign-off before final payment.',
@@ -602,7 +614,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Estimating & Profit',
     readingTime: 8,
     keywords: ['construction estimate template', 'how to price a construction job', 'contractor estimate', 'job pricing'],
-    related: ['how-to-create-a-construction-estimate-with-ai', 'how-to-calculate-job-profit-margin', 'how-to-follow-up-on-a-construction-estimate'],
+    related: ['how-to-create-a-construction-estimate-with-ai', 'how-to-calculate-job-profit-margin', 'how-to-follow-up-on-a-construction-estimate', 'material-takeoff'],
   },
   {
     slug: 'change-order-form-guide',
