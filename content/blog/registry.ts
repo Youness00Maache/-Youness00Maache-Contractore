@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'construction-schedule-template',
+    title: 'Construction Schedule Template for Small Jobs (+ Example)',
+    description: 'A copyable construction schedule template for small jobs: phases, crews, dates, dependencies and inspections, with a filled-in kitchen remodel example.',
+    date: '2026-12-16',
+    updated: '2026-12-16',
+    author: AUTHOR,
+    category: 'Project Paperwork',
+    readingTime: 7,
+    keywords: ['construction schedule template', 'construction schedule', 'residential construction schedule', 'remodel schedule template'],
+    related: ['construction-proposal-template', 'construction-payment-schedule-template', 'daily-job-report-template'],
+  },
+  {
     slug: 'plumbing-scope-of-work-template',
     title: 'Plumbing Scope of Work Template (+ 2 Filled-In Examples)',
     description: 'A copyable plumbing scope of work template: fixtures, materials, permit, shut-offs, exclusions and sign-off, with a bathroom and a water heater example.',
@@ -219,7 +231,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Invoicing & Payments',
     readingTime: 6,
     keywords: ['construction payment schedule', 'contractor payment schedule', 'payment schedule template', 'construction draw schedule', 'milestone payment schedule'],
-    related: ['how-much-deposit-can-a-contractor-ask-for', 'progress-billing-schedule-of-values-for-contractors', 'retainage-in-construction'],
+    related: ['how-much-deposit-can-a-contractor-ask-for', 'progress-billing-schedule-of-values-for-contractors', 'retainage-in-construction', 'construction-schedule-template'],
   },
   {
     slug: 'retainage-in-construction',
