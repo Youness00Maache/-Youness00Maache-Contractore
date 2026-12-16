@@ -6,11 +6,12 @@
   timer run had skipped: weekly usage at 90%).
 - METHOD CHANGED 2026-11-24 (owner): data-first topics (Search Console + Keyword Planner volumes), SERP check, one post
   at a time, 1-2 page improvements every day. See "The method" at the top of DAILY_PROCEDURE.md.
-- Posts live from this routine: 35 (20 up to 2026-11-24 + 4 on 2026-11-26 + 4 on 2026-11-29 + 3 on 2026-12-03 + 4 on 2026-12-15). Posts before it: 24. Registry order = newest first.
+- Posts live from this routine: 39 (20 up to 2026-11-24 + 4 on 2026-11-26 + 4 on 2026-11-29 + 3 on 2026-12-03 + 4 on 2026-12-15 + 4 on 2026-12-16). Posts before it: 24. Registry order = newest first.
 - Last data review: 2026-12-15 (`metrics/2026-12-15.md`, Google + Bing). Next review due 2026-12-18.
 - NO RUNS 2026-12-04 to 2026-12-14 (nothing on origin/main or the branch for those days; the timer did not produce a run).
-- Pending Google indexing requests (pending-index): https://www.contractordocs.app/blog/lien-waivers-explained
-  (quota exceeded on 2026-12-15 after 6 accepted requests; request it first next run).
+- Pending Google indexing requests (pending-index): https://www.contractordocs.app/blog/e-signatures-for-contractors
+  (quota exceeded on 2026-12-16 after 6 accepted requests; request it first next run). The daily quota has been 6
+  accepted requests on both 12-15 and 12-16: plan for 6.
 - Keyword Planner works (2026-12-15): Tools > Keyword Planner > "Get search volume and forecasts" with a keyword list,
   then set the location to United States (it starts on Morocco). It creates a draft plan; that is fine (no campaign, no
   payment). Volumes read today are in `metrics/2026-12-15.md` and the backlog.
@@ -43,13 +44,17 @@ Verify every fact (laws, numbers, product features) before writing. Legal and ta
 
 | Rating | Working title / target query | Intent | Notes | Status |
 | --- | --- | --- | --- | --- |
-| H | construction schedule template | template | KP 12-15: 100-1K (High competition); app has only a basic job calendar: be honest | todo |
-| M | plumbing scope of work template | template / trade | GSC 12-15: 31 impr @23.7 on the general scope post; KP 10-100; maybe electrical/HVAC scope variants later | todo |
+| H | invoice payment terms (what to put on a contractor invoice: due on receipt, net 15/30, deposit, progress) | question / template | KP 12-16: invoice payment terms 100-1K, invoice terms and conditions 100-1K; check overlap with net-30 and late-fee posts (absorb the "net 30 vs due on receipt" row) | todo |
+| M | REFRESH daily-job-report-template for "construction daily log" | refresh | KP 12-16: construction daily log 100-1K (+900% 3-month change); the daily report post covers the intent: add the wording, not a new post | todo |
+| H | material takeoff | how-to | KP 12-16: 100-1K | used 2026-12-16 |
+| H | REFRESH e-signatures-for-contractors for "electronic contract signing" / "esign contract" | refresh | GSC 12-16: electronic contract signing 23 @42.4, esign contract 23 @56.3, esign contracts 20 @49.3, construction contract e signature 22 @79.6; page 364 impr @43 (12-15) | done 2026-12-16; judge 12-24 |
+| H | construction schedule template | template | KP 12-15: 100-1K (High competition); app has only a basic job calendar: be honest | used 2026-12-16 |
+| M | plumbing scope of work template | template / trade | GSC 12-16: 34 impr @23.5 on the general scope post; KP 10-100; maybe electrical/HVAC scope variants later (KP 12-16: electrical scope of work 10-100) | used 2026-12-16 |
 | M | REFRESH past-due-invoice-letter for "past due invoice letter" / "past due notice" | refresh | GSC 12-15: 352 impr @18.8, 0 clicks | done 2026-12-15; judge 12-21 |
 | H | contractor receipt template | template | KP 12-15: 100-1K; GSC handyman receipt template 36 impr | used 2026-12-15 |
 | H | REFRESH how-to-write-a-construction-invoice (or new post) for "contractor invoice template" / "construction invoice template" | refresh / template | KP 2026-11-29: 1K-10K each; post ranks 65 (17 impr); check intent before a new post | done 2026-12-03 (metadata + question H2s); judge 12-09 |
 | H | REFRESH lien-waivers-explained for "lien waiver form" | refresh | KP 2026-11-29: lien waiver / lien waiver form 1K-10K each | done 2026-12-15 (metadata + question H2s); judge 12-21 |
-| M | REFRESH time-and-materials-vs-fixed-price-contract for "fixed price vs time and material" | refresh | GSC 2026-11-29: 31 impr at 48.8, page 72 impr at 40.9 | todo |
+| M | REFRESH time-and-materials-vs-fixed-price-contract for "fixed price vs time and material" | refresh | GSC 2026-11-29: 31 impr at 48.8, page 72 impr at 40.9; GSC 12-16: 90 @47.3 | done 2026-12-16; judge 12-24 |
 | H | change order template (copyable, filled-in) | template | KP 2026-11-24: "change order template" 1K-10K; check overlap with change-order-form-guide (47 impr, pos 30.7): maybe refresh that post for this query instead | used 2026-11-26 |
 | H | construction proposal template | template | KP: 1K-10K; distinct from scope of work and estimate template; link estimate-vs-quote-vs-bid | used 2026-11-26 |
 | H | subcontractor agreement: what to include (checklist) | template | KP: subcontractor agreement / contract 1K-10K each; not legal advice; app: subcontracts (Premium) | used 2026-11-26 |
@@ -85,7 +90,7 @@ Verify every fact (laws, numbers, product features) before writing. Legal and ta
 | M | progress billing / schedule of values step by step | how-to | | used 2026-11-22 |
 | M | net 30 vs due on receipt for contractors | question | | todo |
 | M | how to take job-site photos that protect you (before, during, after) | checklist | | used 2026-11-24 |
-| M | final walkthrough checklist (client walkthrough before final payment) | template | KP 12-15: 100-1K; check overlap with punch list, closeout and certificate of completion posts | todo |
+| M | final walkthrough checklist (client walkthrough before final payment) | template | KP 12-15: 100-1K; check overlap with punch list, closeout and certificate of completion posts | used 2026-12-16 |
 | M | how to schedule multiple jobs and crews | how-to | | todo |
 | M | how to track leftover materials and tools (small contractor inventory) | how-to | | todo |
 | M | do contractors charge sales tax on labor and materials | question | varies by state; point to state tax office; no invented rates | todo |
@@ -96,6 +101,50 @@ Verify every fact (laws, numbers, product features) before writing. Legal and ta
 | L | how to write a change order for a handyman job (example) | how-to / trade | | todo |
 
 ## Daily entries
+
+### 2026-12-16 (published: 4 articles + 2 improvements)
+Usage at start: weekly 74% (all models), Fable weekly 0%, no 5-hour window reported (information only).
+First action: the pending-index request for https://www.contractordocs.app/blog/lien-waivers-explained (accepted).
+Topics and data: plumbing scope of work template = Search Console 34 impr @23.5 (28 days, no focused page; KP 10-100);
+Keyword Planner (US, read today, "Get search volume and forecasts", location switched from Morocco to United States):
+construction schedule template 100-1K, final walkthrough checklist 100-1K, material takeoff 100-1K; also invoice payment
+terms 100-1K, invoice terms and conditions 100-1K, construction daily log 100-1K (backlog); 10-100: electrical scope of
+work, how much to markup materials, construction warranty letter.
+SERP check (WebSearch, summaries only): plumbing scope = vendor templates (ServiceTitan, Housecall Pro, ClickUp, Tradify,
+Simpro); construction schedule = spreadsheet/Gantt template galleries (Smartsheet, Procore, Vertex42, Mastt); final
+walkthrough = mostly home-buyer pre-closing lists (Redfin, This Old House, Zillow) plus an NAHB QC form; material takeoff
+= Autodesk, Trimble, Procore, ProjectManager explainers. Ours add: two filled-in plumbing scopes and an exclusions
+checklist; a dated kitchen-remodel schedule built backwards plus a two-week look-ahead; the contractor-run walkthrough
+(pre-walk, room table, sorting found items, handover table, holdback wording); takeoff worked examples whose math adds up
+(room drywall/paint/baseboard, concrete pad in cubic yards) and a mistakes list.
+Product claims checked: Proposal section Scope tab and saved scope templates (scope post), Punch list tab with done/
+verified and photos (punch list post), work order completion sign-off (closeout post), job calendar with assigned worker
+and pipeline board, no dispatch/route/GPS (compare pages), Quick measure Room/Roof/Volume modes and price book kit parts
+(trade landing pages). The schedule post says plainly that ContractorDocs has no Gantt chart.
+
+| # | Slug | Target query | Intent | URL | Live (Googlebot) | IndexNow | Google request | Bing |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | plumbing-scope-of-work-template | plumbing scope of work template | template / trade | https://www.contractordocs.app/blog/plumbing-scope-of-work-template | 200, title, JSON-LD ok, in sitemap | HTTP 200 | requested | submitted |
+| 2 | construction-schedule-template | construction schedule template | template | https://www.contractordocs.app/blog/construction-schedule-template | same | HTTP 200 | requested | submitted |
+| 3 | final-walkthrough-checklist | final walkthrough checklist | template / checklist | https://www.contractordocs.app/blog/final-walkthrough-checklist | same | HTTP 200 | requested | submitted |
+| 4 | material-takeoff | material takeoff | how-to | https://www.contractordocs.app/blog/material-takeoff | same | HTTP 200 (90 URLs) | requested | submitted |
+
+Improved https://www.contractordocs.app/blog/time-and-materials-vs-fixed-price-contract: title "Fixed Price vs Time and
+Materials: Which Should You Use?", description, answer starts "Fixed price vs time and materials comes down to risk",
+6 H2s as questions, keywords, updated 2026-12-16 (because: 28 days "fixed price vs time and material" 90 @47.3, "time and
+materials vs fixed fee" 35 @47.3, "time and materials vs fixed price" 25 @43.7; page 319 impr @39.3, 0 clicks). Google
+request accepted. Judge 12-24.
+Improved https://www.contractordocs.app/blog/e-signatures-for-contractors: title "E-Sign Contracts: Electronic Contract
+Signing for Contractors", description, answer, keywords, 5 H2s as questions, updated 2026-12-16 (because: "electronic
+contract signing" 23 @42.4, "esign contract" 23 @56.3, "esign contracts" 20 @49.3, "construction contract e signature" 22
+@79.6; page 364 impr @43.1, 0 clicks). Google request: QUOTA EXCEEDED -> pending-index.
+Related lists: general scope post -> plumbing scope; payment schedule -> construction schedule; punch list and job
+closeout -> final walkthrough; construction estimate template -> material takeoff.
+Checks: lint after each post; tsc, build and seo:check before every push (87 -> 90 pages). Pushes: 3664f41, 33d7982,
+9a8e1cc, 8f71155, 1f5c4ef (fast-forward). Posts 2, 3 and 4 were lengthened to pass the 1200-word minimum (look-ahead
+section, return-visit paragraph, common-mistakes section). Takeoff example fixed before publishing (corner bead does not
+belong in a four-inside-corner room; replaced with baseboard). Google: 6 accepted (lien waiver + 4 posts + T&M), quota
+on the 7th. Bing: Submit URLs, 6 URLs, success.
 
 ### 2026-12-15 (published: 4 articles + 2 improvements + data review)
 Usage at start: weekly 69% (all models), Fable weekly 0%, no 5-hour window reported (information only). No runs from
