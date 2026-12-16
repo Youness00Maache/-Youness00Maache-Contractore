@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'final-walkthrough-checklist',
+    title: 'Final Walkthrough Checklist for Contractors (Room by Room)',
+    description: 'A contractor’s final walkthrough checklist: pre-walk, room-by-room checks, handling punch items, documents to hand over and the sign-off before final payment.',
+    date: '2026-12-16',
+    updated: '2026-12-16',
+    author: AUTHOR,
+    category: 'Project Paperwork',
+    readingTime: 6,
+    keywords: ['final walkthrough checklist', 'final walkthrough construction', 'contractor final walkthrough', 'client walkthrough checklist'],
+    related: ['punch-list-template-for-contractors', 'job-closeout-checklist-for-contractors', 'certificate-of-completion-construction'],
+  },
+  {
     slug: 'construction-schedule-template',
     title: 'Construction Schedule Template for Small Jobs (+ Example)',
     description: 'A copyable construction schedule template for small jobs: phases, crews, dates, dependencies and inspections, with a filled-in kitchen remodel example.',
@@ -279,7 +291,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Project Paperwork',
     readingTime: 6,
     keywords: ['punch list template', 'construction punch list', 'punch list example', 'punch list walkthrough'],
-    related: ['job-closeout-checklist-for-contractors', 'work-order-examples-for-contractors', 'certificate-of-completion-construction'],
+    related: ['job-closeout-checklist-for-contractors', 'work-order-examples-for-contractors', 'certificate-of-completion-construction', 'final-walkthrough-checklist'],
   },
   {
     slug: 'job-site-photos-for-contractors',
@@ -387,7 +399,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Project Paperwork',
     readingTime: 7,
     keywords: ['job closeout checklist for contractors', 'construction closeout checklist', 'punch list and final invoice', 'project closeout documents'],
-    related: ['contractor-warranty-letter-template', 'lien-waivers-explained', 'certificate-of-completion-construction'],
+    related: ['contractor-warranty-letter-template', 'lien-waivers-explained', 'certificate-of-completion-construction', 'final-walkthrough-checklist'],
   },
   {
     slug: 'time-and-materials-vs-fixed-price-contract',
