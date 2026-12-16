@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'plumbing-scope-of-work-template',
+    title: 'Plumbing Scope of Work Template (+ 2 Filled-In Examples)',
+    description: 'A copyable plumbing scope of work template: fixtures, materials, permit, shut-offs, exclusions and sign-off, with a bathroom and a water heater example.',
+    date: '2026-12-16',
+    updated: '2026-12-16',
+    author: AUTHOR,
+    category: 'Project Paperwork',
+    readingTime: 7,
+    keywords: ['plumbing scope of work template', 'plumbing scope of work', 'scope of work for plumbing', 'plumbing scope of work example'],
+    related: ['how-to-write-a-construction-scope-of-work', 'free-plumbing-invoice-template', 'change-order-form-guide'],
+  },
+  {
     slug: 'how-to-estimate-a-landscaping-job',
     title: 'How to Estimate a Landscaping Job (With Examples)',
     description: 'How to write a landscaping estimate: measure beds, convert to cubic yards, price plants and labor from crew-hours, add removal and profit, with two examples.',
@@ -435,7 +447,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Project Paperwork',
     readingTime: 9,
     keywords: ['how to write a scope of work', 'construction scope of work template', 'scope of work for contractors', 'scope of work example'],
-    related: ['construction-estimate-template', 'change-order-form-guide', 'construction-proposal-template'],
+    related: ['construction-estimate-template', 'change-order-form-guide', 'construction-proposal-template', 'plumbing-scope-of-work-template'],
   },
   {
     slug: 'how-to-create-a-construction-estimate-with-ai',
