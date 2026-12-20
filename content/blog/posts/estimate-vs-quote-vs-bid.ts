@@ -42,6 +42,19 @@ A bid is a price submitted to win work against other contractors. Subcontractors
 
 A proposal wraps the price in everything else the client needs to decide: the [scope of work](/blog/how-to-write-a-construction-scope-of-work), inclusions and exclusions, the schedule, the payment schedule, photos or drawings, and the terms. On a remodel, a proposal often includes options, such as [good, better and best](/blog/good-better-best-pricing-for-contractors) choices, so the client can pick a level instead of saying no.
 
+## What is the difference between an estimate and a proposal?
+
+An estimate answers one question: roughly what will this cost? A proposal answers every question the client has before saying yes: what exactly is included and excluded, when the work happens, how payments are split, and the terms. In practice, a proposal usually contains a price, and that price can be written as an estimate (it may change) or as a quote (it is fixed for the stated scope).
+
+| | Estimate | Proposal |
+| --- | --- | --- |
+| Main purpose | Give an approximate price | Win the job and set the terms |
+| Typical contents | Line items or a total, with assumptions | Price, scope, exclusions, schedule, payment schedule, terms |
+| Can the price change? | Yes, within the stated assumptions | Depends on how the price inside it is worded |
+| When to send it | Early, to qualify the client | When the client is ready to decide |
+
+The same split applies to a bid vs a proposal and a quote vs a proposal: a bid or a quote is the price, and the proposal is the full document around it. If you need the full document, start from the [construction proposal template](/blog/construction-proposal-template).
+
 ## Is an estimate legally binding?
 
 It depends on the wording, on whether the client accepted it, and on the law where you work. An approved and signed estimate is often treated like a contract. Some states also have specific rules for home improvement contracts and for how much a final bill may differ from a written estimate. Rules vary by state, and this is not legal advice. The safe habit: say in writing whether the price is an estimate or a fixed price, and what would change it.
