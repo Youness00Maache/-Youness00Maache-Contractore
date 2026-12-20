@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'how-to-estimate-a-concrete-job',
+    title: 'How to Estimate a Concrete Job (Cubic Yards + Examples)',
+    description: 'How to write a concrete estimate: cubic yards with waste, base, forms, rebar or mesh, labor from crew-hours, demolition and profit, with a patio and driveway example.',
+    date: '2026-12-20',
+    updated: '2026-12-20',
+    author: AUTHOR,
+    category: 'Estimating & Profit',
+    readingTime: 6,
+    keywords: ['concrete estimate', 'how to estimate a concrete job', 'how to price concrete jobs', 'concrete cubic yards calculation'],
+    related: ['material-takeoff', 'how-to-set-your-contractor-labor-rate', 'how-to-estimate-a-fence-job'],
+  },
+  {
     slug: 'electrical-estimate-template',
     title: 'Electrical Estimate Template (+ Filled-In Panel Upgrade Example)',
     description: 'A copyable electrical estimate template: scope, materials, labor, permit, exclusions and terms, with a filled-in 200 A panel upgrade and EV circuit example.',
@@ -51,7 +63,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Estimating & Profit',
     readingTime: 6,
     keywords: ['material takeoff', 'how to do a material takeoff', 'construction takeoff', 'quantity takeoff'],
-    related: ['construction-estimate-template', 'material-log-job-costing', 'how-to-estimate-a-landscaping-job'],
+    related: ['construction-estimate-template', 'material-log-job-costing', 'how-to-estimate-a-landscaping-job', 'how-to-estimate-a-concrete-job'],
   },
   {
     slug: 'final-walkthrough-checklist',
