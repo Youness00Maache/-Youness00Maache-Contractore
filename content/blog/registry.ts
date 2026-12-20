@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'construction-contract-template',
+    title: 'Construction Contract Template: 16 Clauses for Small Jobs',
+    description: 'A construction contract template for small contractors: scope, exclusions, price, payment schedule, changes, warranty and disputes, with sample wording.',
+    date: '2026-12-20',
+    updated: '2026-12-20',
+    author: AUTHOR,
+    category: 'Project Paperwork',
+    readingTime: 7,
+    keywords: ['construction contract template', 'construction contract', 'home improvement contract', 'remodeling contract template'],
+    related: ['construction-proposal-template', 'subcontractor-agreement-checklist', 'change-order-form-guide'],
+  },
+  {
     slug: 'how-to-estimate-a-concrete-job',
     title: 'How to Estimate a Concrete Job (Cubic Yards + Examples)',
     description: 'How to write a concrete estimate: cubic yards with waste, base, forms, rebar or mesh, labor from crew-hours, demolition and profit, with a patio and driveway example.',
@@ -267,7 +279,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Estimating & Profit',
     readingTime: 6,
     keywords: ['construction proposal template', 'construction proposal', 'contractor proposal template', 'how to write a construction proposal'],
-    related: ['how-to-write-a-construction-scope-of-work', 'estimate-vs-quote-vs-bid', 'construction-payment-schedule-template'],
+    related: ['how-to-write-a-construction-scope-of-work', 'estimate-vs-quote-vs-bid', 'construction-payment-schedule-template', 'construction-contract-template'],
   },
   {
     slug: 'certificate-of-completion-construction',
