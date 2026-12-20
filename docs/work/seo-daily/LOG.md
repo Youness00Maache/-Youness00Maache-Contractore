@@ -6,16 +6,16 @@
   timer run had skipped: weekly usage at 90%).
 - METHOD CHANGED 2026-11-24 (owner): data-first topics (Search Console + Keyword Planner volumes), SERP check, one post
   at a time, 1-2 page improvements every day. See "The method" at the top of DAILY_PROCEDURE.md.
-- Posts live from this routine: 39 (20 up to 2026-11-24 + 4 on 2026-11-26 + 4 on 2026-11-29 + 3 on 2026-12-03 + 4 on 2026-12-15 + 4 on 2026-12-16). Posts before it: 24. Registry order = newest first.
-- Last data review: 2026-12-15 (`metrics/2026-12-15.md`, Google + Bing). Next review due 2026-12-18.
-- NO RUNS 2026-12-04 to 2026-12-14 (nothing on origin/main or the branch for those days; the timer did not produce a run).
-- Pending Google indexing requests (pending-index): https://www.contractordocs.app/blog/e-signatures-for-contractors
-  (quota exceeded on 2026-12-16 after 6 accepted requests; request it first next run). The daily quota has been 6
-  accepted requests on both 12-15 and 12-16: plan for 6.
+- Posts live from this routine: 43 (20 up to 2026-11-24 + 4 on 2026-11-26 + 4 on 2026-11-29 + 3 on 2026-12-03 + 4 on 2026-12-15 + 4 on 2026-12-16 + 4 on 2026-12-20). Posts before it: 24. Registry order = newest first.
+- Last data review: 2026-12-20 (`metrics/2026-12-20.md`, Google only: Bing signed out). Next review due 2026-12-23.
+- NO RUNS 2026-12-04 to 2026-12-14 and 2026-12-17 to 2026-12-19 (the timer did not produce a run).
+- Pending Google indexing requests (pending-index): none. 2026-12-20: 7 requests accepted, no quota message (12-15
+  and 12-16 stopped at 6); plan for 6 to 7.
 - Keyword Planner works (2026-12-15): Tools > Keyword Planner > "Get search volume and forecasts" with a keyword list,
   then set the location to United States (it starts on Morocco). It creates a draft plan; that is fine (no campaign, no
   payment). Volumes read today are in `metrics/2026-12-15.md` and the backlog.
-- Bing Webmaster Tools is SIGNED IN again (2026-12-15): Submit URLs worked (6 URLs).
+- Bing Webmaster Tools was SIGNED OUT on 2026-12-20 (the submit page redirected to the public "about" page). Not signed in
+  (owner rule). The owner needs to sign in to Bing Webmaster Tools again in Chrome; IndexNow keeps covering Bing meanwhile.
 - Unpublished work waiting on branch `seo-daily`: none (everything is on origin/main).
 - Google quota tip: run the Google requests BEFORE ~20:00 local, or at least before the Framitor job reaches its
   indexing step, because both share the account's daily quota.
@@ -44,7 +44,15 @@ Verify every fact (laws, numbers, product features) before writing. Legal and ta
 
 | Rating | Working title / target query | Intent | Notes | Status |
 | --- | --- | --- | --- | --- |
-| H | invoice payment terms (what to put on a contractor invoice: due on receipt, net 15/30, deposit, progress) | question / template | KP 12-16: invoice payment terms 100-1K, invoice terms and conditions 100-1K; check overlap with net-30 and late-fee posts (absorb the "net 30 vs due on receipt" row) | todo |
+| H | REFRESH how-to-write-a-construction-invoice for "contractor invoice template" | refresh | KP 12-20: contractor invoice template 1K-10K; page 61 impr @18 (28 days) | todo |
+| H | construction bid sheet | template | KP 12-20: 100-1K (+900%); check overlap with contractor-bid-template (445 @54): maybe refresh instead | todo |
+| M | drywall estimate (how to estimate a drywall job) | how-to / trade | KP 12-20: 100-1K; material-takeoff has a drywall room example: link it | todo |
+| M | plumbing / roofing estimate template | template / trade | KP 12-20: 100-1K each; model: electrical-estimate-template | todo |
+| M | painting contract template | template / trade | KP 12-20: 100-1K; link construction-contract-template; not legal advice | todo |
+| H | concrete estimate | how-to / trade | KP 12-20: 1K-10K | used 2026-12-20 |
+| H | construction contract template (+ home improvement / remodeling contract) | template | KP 12-20: 1K-10K; home improvement contract and remodeling contract template 100-1K each (covered in the same post) | used 2026-12-20 |
+| M | electrical estimate template | template / trade | KP 12-20: 100-1K | used 2026-12-20 |
+| H | invoice payment terms (what to put on a contractor invoice: due on receipt, net 15/30, deposit, progress) | question / template | KP 12-16 and 12-20: invoice payment terms 100-1K, invoice terms and conditions 100-1K; absorbed the "net 30 vs due on receipt" row | used 2026-12-20 |
 | M | REFRESH daily-job-report-template for "construction daily log" | refresh | KP 12-16: construction daily log 100-1K (+900% 3-month change); the daily report post covers the intent: add the wording, not a new post | todo |
 | H | material takeoff | how-to | KP 12-16: 100-1K | used 2026-12-16 |
 | H | REFRESH e-signatures-for-contractors for "electronic contract signing" / "esign contract" | refresh | GSC 12-16: electronic contract signing 23 @42.4, esign contract 23 @56.3, esign contracts 20 @49.3, construction contract e signature 22 @79.6; page 364 impr @43 (12-15) | done 2026-12-16; judge 12-24 |
@@ -88,7 +96,7 @@ Verify every fact (laws, numbers, product features) before writing. Legal and ta
 | M | how much markup to put on materials | question | markup vs margin link, no fixed "right" number | todo |
 | M | retainage explained for subcontractors | question | KP 1K-10K | used 2026-11-24 |
 | M | progress billing / schedule of values step by step | how-to | | used 2026-11-22 |
-| M | net 30 vs due on receipt for contractors | question | | todo |
+| M | net 30 vs due on receipt for contractors | question | covered by invoice-payment-terms | used 2026-12-20 |
 | M | how to take job-site photos that protect you (before, during, after) | checklist | | used 2026-11-24 |
 | M | final walkthrough checklist (client walkthrough before final payment) | template | KP 12-15: 100-1K; check overlap with punch list, closeout and certificate of completion posts | used 2026-12-16 |
 | M | how to schedule multiple jobs and crews | how-to | | todo |
@@ -101,6 +109,49 @@ Verify every fact (laws, numbers, product features) before writing. Legal and ta
 | L | how to write a change order for a handyman job (example) | how-to / trade | | todo |
 
 ## Daily entries
+
+### 2026-12-20 (published: 4 articles + 2 improvements + data review)
+Usage at start: weekly 31% (all models), Fable weekly 0%, no 5-hour window reported (information only). No runs on
+12-17, 12-18 or 12-19; nothing unpublished was waiting. First action: the pending-index request for
+https://www.contractordocs.app/blog/e-signatures-for-contractors (accepted).
+Topics and data: Search Console (28 days) had no strong query without a page (the top queries all have posts), so the
+topics come from Keyword Planner (US, read today): concrete estimate 1K-10K, construction contract template 1K-10K,
+invoice payment terms 100-1K (backlog), electrical estimate template 100-1K. Other volumes in `metrics/2026-12-20.md`.
+SERP check (WebSearch, summaries only): concrete = Procore, Houzz Pro, Jobber, Housecall Pro guides (site visit, cubic
+yards, labor, overhead); contract template = form/e-sign vendors (Adobe, Docusign, Levelset, PandaDoc, Jotform) and US DOT
+pages; payment terms = PayPal, Xero, Sage, FreshBooks, Wise generic small-business pages; electrical estimate = vendor
+download pages (ServiceTitan, Jobber, FreshBooks, Housecall Pro, Simpro). Ours add: contractor-specific term choices by
+client type with copyable wording for 4 situations; a filled-in 200 A panel + EV circuit estimate whose math adds up and a
+"left off" checklist; a 12 x 16 patio estimate and a driveway thickness comparison with the cubic-yard math; a 16-clause
+contract outline with sample wording, a filled-in 30/40/30 payment table and home improvement contract cautions.
+Product claims checked: due-date choices in setup (lib/setup/moneyDefaults.ts: on receipt, 7, 14, 15, default 30),
+estimate terms and invoice late-fee wording (components/setup/SetupSteps.tsx), Pay now goes to the contractor's own
+PayPal/Square/Stripe/bank link and ContractorDocs does not process cards (compare pages; the first draft said "pay by
+card", fixed before commit), price book kits, Convert to invoice and signed estimates lock (for-electricians), Quick
+measure Volume mode (for-landscapers), proposal tabs and payment schedule (construction-proposal-template). The contract
+post says plainly that ContractorDocs does not generate legal contracts.
+
+| # | Slug | Target query | Intent | URL | Live (Googlebot) | IndexNow | Google request | Bing |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | invoice-payment-terms | invoice payment terms | question / template | https://www.contractordocs.app/blog/invoice-payment-terms | 200, title, JSON-LD ok, in sitemap | HTTP 200 (94 URLs) | requested | not submitted (signed out) |
+| 2 | electrical-estimate-template | electrical estimate template | template / trade | https://www.contractordocs.app/blog/electrical-estimate-template | same | same | requested | same |
+| 3 | how-to-estimate-a-concrete-job | concrete estimate | how-to / trade | https://www.contractordocs.app/blog/how-to-estimate-a-concrete-job | same | same | requested | same |
+| 4 | construction-contract-template | construction contract template | template | https://www.contractordocs.app/blog/construction-contract-template | same | same | requested | same |
+
+Improved https://www.contractordocs.app/blog/best-ai-tools-for-contractors: new section "Which AI estimating tools let
+you make a draft before you pay?" (table + Free plan facts), FAQ "Can AI build an estimate from my notes or a voice
+memo?", description, updated 2026-12-20 (because: 288 impr @12, 1 click; queries are AI-assistant questions such as
+"which ai construction scheduling tools let me generate a draft before paying?" 14 @6). Google request accepted.
+Improved https://www.contractordocs.app/blog/change-order-form-guide: H2 "How do you write a change order?", new section
+"change order request vs change order" with a table incl. field change orders, FAQ "What is a change order request?",
+keyword, updated 2026-12-20 (because: 125 impr @18, 0 clicks; "change orders" 14 @19, "field change order" 5 @12,
+"change order request" 5 @16, "how to write a change order" 5 @20). Google request accepted.
+Related lists: net-30 -> invoice payment terms; free electrical invoice template -> electrical estimate; material takeoff
+-> concrete; construction proposal template -> construction contract.
+Checks: lint after each post; tsc, build and seo:check before every push (90 -> 94 pages). Pushes: 02f5ac7, 6e4f883,
+019ad6b, cb0cc7e, 128307f (fast-forward). Google: 7 accepted (e-signatures, 4 posts, 2 improvements), no quota message.
+Bing: Webmaster Tools signed out (needs the owner); IndexNow HTTP 200 covers Bing. Data review: `metrics/2026-12-20.md`.
+Chrome dropped its connection twice for a few seconds; retried and continued.
 
 ### 2026-12-16 (published: 4 articles + 2 improvements)
 Usage at start: weekly 74% (all models), Fable weekly 0%, no 5-hour window reported (information only).
