@@ -53,7 +53,7 @@ If something changes the scope, the price or the finish date of the original con
 
 Moving an outlet two feet before rough-in may cost you nothing. Write it up anyway as a no-cost change order. It documents that the client asked for it, so nobody calls it a mistake at the final walkthrough.
 
-## What to put on a change order form
+## How do you write a change order? (what to put on the form)
 
 A good change order reads on its own. Someone who has never seen the job should understand what changed, why, what it costs and how it affects the finish date.
 
@@ -159,6 +159,18 @@ On any job with more than one change, keep a simple log. It is the single source
 
 Bill approved change orders as their own line items on your next progress invoice, referencing the CO number. That way the client sees exactly what they are paying for. Our guide on [how to write a construction invoice](/blog/how-to-write-a-construction-invoice) shows how to lay those lines out.
 
+## What is the difference between a change order request and a change order?
+
+The words get mixed up on site, but the order of events is simple:
+
+| Document | Who starts it | What it does | Binding? |
+| --- | --- | --- | --- |
+| Change order request | The client asks, or you propose a change | Describes the change and, from you, its price and days | Not yet: it is a proposal |
+| Change order | You, after the price is agreed | Changes the scope, price and schedule of the contract | Yes, once both sides sign |
+| Field change order | Someone on site, for an urgent or small change | Records a change approved on the spot | Only if your contract allows it; formalize it quickly |
+
+A field change order is the riskiest of the three. If water is coming through a wall, you may need a yes before there is time to price everything. Write down what was agreed, who agreed and when, get a signature or at least a written reply the same day, and turn it into a priced change order within a few days. Some contracts say who on site may approve changes; check yours.
+
 ## What are the most common change order mistakes?
 
 - **Vague scope.** "Extra electrical" is not a scope. Quantities, products and locations are.
@@ -200,6 +212,10 @@ In ContractorDocs, the change order is one of 12 [document types](/features#docu
     {
       q: 'What if the client refuses to sign but wants the work done?',
       a: 'Don’t start it. Explain that you can only do work that is in the contract or in a signed change order, and offer to adjust the scope or price. If it is an emergency, get written time-and-materials approval with a not-to-exceed amount and formalize it as soon as the cost is known.',
+    },
+    {
+      q: 'What is a change order request?',
+      a: 'A change order request describes a proposed change and its price and schedule effect before anyone has agreed to it. Once the client accepts and both sides sign, it becomes a change order that changes the contract.',
     },
     {
       q: 'How do I bill an approved change order?',

@@ -85,6 +85,20 @@ AI that reads receipts and supplier bills saves typing and catches costs that ne
 - [ ] Try it on a real past job before you commit
 - [ ] Confirm you can review everything before it reaches a client
 
+## Which AI estimating tools let you make a draft before you pay?
+
+Look for a free plan or a free trial that includes AI requests, not only a demo video. The honest test is simple: describe one of your real jobs, the way you would say it to your office, and see what comes back before you enter a card.
+
+| What to test for free | What a good result looks like |
+| --- | --- |
+| A job typed in one or two sentences | Line items you would actually use, on the right client |
+| The same job dictated from your phone | The same draft, without typing on site |
+| Notes or a few site photos attached | Scope lines that match what you wrote or showed |
+| A job with items in your price list | Your prices on those lines; empty prices, not guesses, on the rest |
+| A request for options | Good, better and best versions you can edit |
+
+In ContractorDocs the Free plan includes 15 AI requests a month with no credit card, so you can try this on real work before paying. You type the job or tap the microphone and say it, attach up to 3 photos if they help, and review every line before anything is saved or sent. When you run out of requests, you can keep writing documents by hand or upgrade. The [AI estimate generator](/ai-estimate-generator) page shows the whole flow.
+
 ## Where ContractorDocs fits, honestly
 
 ContractorDocs is a document app for contractors: 12 document types, e-signatures, a client portal, Gmail sending, inventory, a price book and job costing, with an AI assistant on every plan. The Free plan includes 15 AI requests a month, Premium ($5 a month) includes 60 and Premium + AI ($10 a month) includes 600. See the [AI estimate generator](/ai-estimate-generator) and [AI invoice generator](/ai-invoice-generator) pages for what it drafts.
@@ -110,6 +124,10 @@ Whatever you choose, keep these decisions human:
     {
       q: 'How much do AI tools for contractors cost?',
       a: 'It varies widely. As of November 2026, AI receptionists are sold as add-ons, for example $29 a month at Jobber and from $49 a month at Joist. ContractorDocs includes AI requests on every plan, including the Free plan, with 60 a month on Premium ($5) and 600 on Premium + AI ($10). See [pricing](/pricing).',
+    },
+    {
+      q: 'Can AI build an estimate from my notes or a voice memo?',
+      a: 'Yes, if the tool accepts free text or dictation. In ContractorDocs you type or dictate the job, can attach up to 3 photos, and the assistant drafts the estimate with your price book prices for matching lines. You check every line before it is saved or sent. The Free plan includes 15 AI requests a month.',
     },
     {
       q: 'Is it safe to let AI send messages to my clients?',
