@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'electrical-estimate-template',
+    title: 'Electrical Estimate Template (+ Filled-In Panel Upgrade Example)',
+    description: 'A copyable electrical estimate template: scope, materials, labor, permit, exclusions and terms, with a filled-in 200 A panel upgrade and EV circuit example.',
+    date: '2026-12-20',
+    updated: '2026-12-20',
+    author: AUTHOR,
+    category: 'Estimating & Profit',
+    readingTime: 6,
+    keywords: ['electrical estimate template', 'electrical estimate', 'electrician estimate template', 'electrical contractor estimate'],
+    related: ['free-electrical-invoice-template', 'construction-estimate-template', 'how-to-set-your-contractor-labor-rate'],
+  },
+  {
     slug: 'invoice-payment-terms',
     title: 'Invoice Payment Terms: What to Put on a Contractor Invoice',
     description: 'Invoice payment terms explained for contractors: due on receipt, net 15, net 30, deposits, progress billing and late fees, with copyable wording for each.',
@@ -579,7 +591,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Invoicing & Payments',
     readingTime: 6,
     keywords: ['electrical invoice template', 'electrician invoice template', 'electrician invoice sample', 'electrical contractor invoice', 'free electrical invoice'],
-    related: ['how-to-write-a-construction-invoice', 'how-contractors-get-paid-faster', 'lien-waivers-explained'],
+    related: ['how-to-write-a-construction-invoice', 'how-contractors-get-paid-faster', 'lien-waivers-explained', 'electrical-estimate-template'],
   },
   {
     slug: 'free-plumbing-invoice-template',
