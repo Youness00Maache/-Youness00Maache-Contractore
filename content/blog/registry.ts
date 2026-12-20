@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'invoice-payment-terms',
+    title: 'Invoice Payment Terms: What to Put on a Contractor Invoice',
+    description: 'Invoice payment terms explained for contractors: due on receipt, net 15, net 30, deposits, progress billing and late fees, with copyable wording for each.',
+    date: '2026-12-20',
+    updated: '2026-12-20',
+    author: AUTHOR,
+    category: 'Invoicing & Payments',
+    readingTime: 8,
+    keywords: ['invoice payment terms', 'payment terms on invoice', 'invoice terms and conditions', 'contractor payment terms'],
+    related: ['net-30-invoice-for-contractors', 'late-fee-on-invoice', 'construction-payment-schedule-template'],
+  },
+  {
     slug: 'material-takeoff',
     title: 'Material Takeoff: How to Do One for a Small Job (+ Examples)',
     description: 'What a material takeoff is and how to do one: units, converting to purchase units, waste, a drywall and paint example, a concrete pad example and a checklist.',
@@ -207,7 +219,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Invoicing & Payments',
     readingTime: 6,
     keywords: ['net 30 invoice', 'net 30 meaning', 'net 30 vs due on receipt', 'contractor payment terms', '2/10 net 30'],
-    related: ['past-due-invoice-letter-templates-for-contractors', 'how-to-write-a-construction-invoice', 'construction-payment-schedule-template', 'late-fee-on-invoice'],
+    related: ['past-due-invoice-letter-templates-for-contractors', 'how-to-write-a-construction-invoice', 'construction-payment-schedule-template', 'late-fee-on-invoice', 'invoice-payment-terms'],
   },
   {
     slug: 'subcontractor-agreement-checklist',
