@@ -3,7 +3,7 @@ import type { BlogPostContent } from '../types.ts';
 const post: BlogPostContent = {
   slug: 'how-to-write-a-construction-invoice',
   answer:
-    'A construction invoice template (or contractor invoice template) should show your business details, a unique invoice number and date, the client and job address, line items that match the estimate, each signed change order, tax, deposits and prior payments, any retainage, the balance due and a calendar due date with how to pay. Send it the same day you finish the work or reach the milestone.',
+    'A contractor invoice template (or construction invoice template) should show your business details, a unique invoice number and date, the client and job address, line items that match the estimate, each signed change order, tax, deposits and prior payments, any retainage, the balance due and a calendar due date with how to pay. Send it the same day you finish the work or reach the milestone.',
   takeaways: [
     'Put a calendar due date on every invoice, not just “Net 30”.',
     'Use the same line-item wording as your estimate and list each signed change order on its own line.',
@@ -14,7 +14,7 @@ const post: BlogPostContent = {
 
 Construction invoices are also more involved than a store receipt. They point back to an estimate or contract, they may cover only one stage of the job, and they have to account for deposits, change orders and sometimes retainage. Get any of that wrong and you hand the client a reason to wait.
 
-This guide walks through every field a contractor invoice needs, shows a worked example with simple numbers, explains progress billing and retainage, and ends with a checklist you can run before you hit send.
+This guide starts with a contractor invoice template you can copy, walks through every field it needs, shows a worked example with simple numbers, explains progress billing and retainage, and ends with a checklist you can run before you hit send.
 
 ## What does a construction invoice have to do?
 
@@ -26,6 +26,34 @@ A good invoice does four jobs at once:
 - **Creates a record.** Your bookkeeper, your accountant and, if it ever comes to it, an attorney will rely on it to show what was billed and when.
 
 If a client can't answer "what is this for, how much, and by when" in under a minute, the invoice needs work.
+
+## Contractor invoice template (copy and fill in)
+
+Replace the brackets. Delete the lines that do not apply to your job.
+
+**INVOICE** [number] | Invoice date: [date] | **Due: [calendar date]**
+
+**From:** [Business name], [address], [phone], [email], license [number]
+
+**Bill to:** [Client name and billing address] | **Job:** [job address]
+
+**Reference:** Estimate [number] dated [date] | Client PO: [number, if they gave you one]
+
+**Work covered:** [one sentence: what was done, and the dates]
+
+| Description | Qty | Unit | Unit price | Amount |
+| --- | --- | --- | --- | --- |
+| [Line from the estimate] | [ ] | [ ] | [ ] | [ ] |
+| [Materials] | [ ] | [ ] | [ ] | [ ] |
+| Change order [number], signed [date] | 1 | lot | [ ] | [ ] |
+
+**Subtotal:** [ ] | **Tax:** [if it applies] | **Total:** [ ]
+
+**Less deposit and earlier payments:** [ ] | **Less retainage:** [if the contract has it]
+
+**BALANCE DUE:** [ ] by [date]. **Pay by:** [methods and payment link]
+
+Prefer a form that does the math? The free [invoice generator](/invoice-generator) has the same fields and adds up the totals.
 
 ## What goes on a contractor invoice, field by field?
 
