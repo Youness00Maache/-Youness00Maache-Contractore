@@ -6,16 +6,17 @@
   timer run had skipped: weekly usage at 90%).
 - METHOD CHANGED 2026-11-24 (owner): data-first topics (Search Console + Keyword Planner volumes), SERP check, one post
   at a time, 1-2 page improvements every day. See "The method" at the top of DAILY_PROCEDURE.md.
-- Posts live from this routine: 43 (20 up to 2026-11-24 + 4 on 2026-11-26 + 4 on 2026-11-29 + 3 on 2026-12-03 + 4 on 2026-12-15 + 4 on 2026-12-16 + 4 on 2026-12-20). Posts before it: 24. Registry order = newest first.
+- Posts live from this routine: 47 (20 up to 2026-11-24 + 4 on 2026-11-26 + 4 on 2026-11-29 + 3 on 2026-12-03 + 4 on 2026-12-15 + 4 on 2026-12-16 + 4 on 2026-12-20 + 4 on 2026-12-22). Posts before it: 24. Registry order = newest first.
 - Last data review: 2026-12-20 (`metrics/2026-12-20.md`, Google only: Bing signed out). Next review due 2026-12-23.
-- NO RUNS 2026-12-04 to 2026-12-14 and 2026-12-17 to 2026-12-19 (the timer did not produce a run).
-- Pending Google indexing requests (pending-index): none. 2026-12-20: 7 requests accepted, no quota message (12-15
+- NO RUNS 2026-12-04 to 2026-12-14, 2026-12-17 to 2026-12-19 and 2026-12-21 (the timer did not produce a run).
+- Pending Google indexing requests (pending-index): none. 2026-12-22: 6 requests accepted (4 posts + 2 improvements), no quota message. 2026-12-20: 7 requests accepted, no quota message (12-15
   and 12-16 stopped at 6); plan for 6 to 7.
 - Keyword Planner works (2026-12-15): Tools > Keyword Planner > "Get search volume and forecasts" with a keyword list,
   then set the location to United States (it starts on Morocco). It creates a draft plan; that is fine (no campaign, no
   payment). Volumes read today are in `metrics/2026-12-15.md` and the backlog.
-- Bing Webmaster Tools was SIGNED OUT on 2026-12-20 (the submit page redirected to the public "about" page). Not signed in
-  (owner rule). The owner needs to sign in to Bing Webmaster Tools again in Chrome; IndexNow keeps covering Bing meanwhile.
+- Bing Webmaster Tools: signed out on 2026-12-20; on 2026-12-22 signed in to an account with NO site ("Welcome, add your
+  site"). The owner needs to sign in with the account that holds contractordocs.app, or approve the import from Search
+  Console. Do not click Import without the owner's OK. IndexNow keeps covering Bing meanwhile.
 - Unpublished work waiting on branch `seo-daily`: none (everything is on origin/main).
 - Google quota tip: run the Google requests BEFORE ~20:00 local, or at least before the Framitor job reaches its
   indexing step, because both share the account's daily quota.
@@ -44,10 +45,24 @@ Verify every fact (laws, numbers, product features) before writing. Legal and ta
 
 | Rating | Working title / target query | Intent | Notes | Status |
 | --- | --- | --- | --- | --- |
-| H | REFRESH how-to-write-a-construction-invoice for "contractor invoice template" | refresh | KP 12-20: contractor invoice template 1K-10K; page 61 impr @18 (28 days) | todo |
+| H | notice of intent to lien / preliminary notice | question / template | KP 12-22: 100-1K each (mechanics lien 10K-100K); state rules vary a lot, not legal advice | todo |
+| H | demand letter for payment (contractor) | template | KP 12-22: 1K-10K; overlap check with past-due-invoice-letter (final notice) and client-wont-pay | todo |
+| H | conditional vs unconditional lien waiver | question | KP 12-22: 1K-10K each (unconditional +900%); GSC 6 impr each @38-42; lien-waivers-explained covers it: refresh first | todo |
+| M | request for information (RFI) construction | template | KP 12-22: 1K-10K | todo |
+| M | proforma invoice / deposit invoice for contractors | question | KP 12-22: proforma 10K-100K (mostly import/export intent), deposit invoice 100-1K | todo |
+| M | flooring estimate; siding estimate | how-to / trade | KP 12-22: 100-1K each (flooring +900%) | todo |
+| M | handyman / landscaping / roofing contract template | template / trade | KP 12-22: 100-1K each; not legal advice | todo |
+| M | painting / handyman / HVAC / remodeling estimate template | template / trade | KP 12-22: 100-1K each | todo |
+| M | how to number invoices | question | KP 12-22: 100-1K | todo |
+| M | 1099 for subcontractors | question | KP 12-22: 100-1K; tax: verify with IRS pages | todo |
+| H | purchase order vs invoice | comparison | KP 12-22: 100-1K (+900%) | used 2026-12-22 |
+| H | AIA billing / construction pay application | how-to | KP 12-22: AIA billing 1K-10K | used 2026-12-22 |
+| H | REFRESH how-to-write-a-construction-invoice for "contractor invoice template" | refresh | KP 12-20: contractor invoice template 1K-10K; page 83 impr @17.8 (12-22) | done 2026-12-22; judge 12-28 |
+| H | REFRESH construction-proposal-template for "sample contractor proposal" | refresh | GSC 12-22: page 855 impr @61.1, 0 clicks | done 2026-12-22; judge 12-28 |
 | H | construction bid sheet | template | KP 12-20: 100-1K (+900%); check overlap with contractor-bid-template (445 @54): maybe refresh instead | todo |
-| M | drywall estimate (how to estimate a drywall job) | how-to / trade | KP 12-20: 100-1K; material-takeoff has a drywall room example: link it | todo |
-| M | plumbing / roofing estimate template | template / trade | KP 12-20: 100-1K each; model: electrical-estimate-template | todo |
+| M | drywall estimate (how to estimate a drywall job) | how-to / trade | KP 12-20 and 12-22: 100-1K | used 2026-12-22 |
+| M | roofing estimate template | template / trade | KP 12-22: 100-1K; model: plumbing-estimate-template | todo |
+| H | plumbing estimate template | template / trade | KP 12-22: 100-1K (+900%) | used 2026-12-22 |
 | M | painting contract template | template / trade | KP 12-20: 100-1K; link construction-contract-template; not legal advice | todo |
 | H | concrete estimate | how-to / trade | KP 12-20: 1K-10K | used 2026-12-20 |
 | H | construction contract template (+ home improvement / remodeling contract) | template | KP 12-20: 1K-10K; home improvement contract and remodeling contract template 100-1K each (covered in the same post) | used 2026-12-20 |
@@ -109,6 +124,48 @@ Verify every fact (laws, numbers, product features) before writing. Legal and ta
 | L | how to write a change order for a handyman job (example) | how-to / trade | | todo |
 
 ## Daily entries
+
+### 2026-12-22 (published: 4 articles + 2 improvements)
+Usage at start: weekly 59% (all models), Fable weekly 0%, no 5-hour window reported (information only). No run on 12-21.
+The PC was restarted at 19:21, after post 1 was live; the same session continued. Nothing was lost or published twice.
+Topics and data: Search Console (28 days: 19 clicks, 9.72K impressions, CTR 0.2%, position 38.8; 88 indexed, 2 not) had no
+strong query without a page, so the topics come from Keyword Planner (US, read today, 53 keywords): plumbing estimate
+template 100-1K (+900% in 3 months), drywall estimate 100-1K, AIA billing 1K-10K, purchase order vs invoice 100-1K (+900%).
+The other volumes are in the backlog rows marked "KP 12-22".
+SERP check (WebSearch, summaries only): plumbing = vendor download pages (ServiceTitan, Jobber, FreshBooks, Housecall Pro);
+drywall = Fine Homebuilding, Jobber, Method, FieldPulse guides; AIA = Procore, Autodesk, Trimble, AIA's own tutorial;
+PO vs invoice = generic accounting pages (Bill.com, FreshBooks, Tipalti, Sage). Ours add: a repipe and a small service
+estimate whose sums are checked, who-repairs-the-wall wording and a customer-supplied fixture section; a basement carried
+from square feet to a total with finish levels in plain words; one pay application with a change order, stored materials and
+retainage that ties out on both pages; both sides of a PO for a contractor (supplier and property manager).
+Product claims checked: PDF download needs a free account (GeneratorPage), good/better/best options and price book
+(for-plumbers), Quick measure Room mode (for-painters), progress billing subtracts earlier billing (for-remodelers), sent
+purchase orders count as job cost (for-remodelers). Said plainly: no official G702/G703 forms; the client's PO number goes
+in the invoice notes (there is no PO field on invoices).
+
+| # | Slug | Target query | Intent | URL | Live (Googlebot) | IndexNow | Google request | Bing |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | plumbing-estimate-template | plumbing estimate template | template / trade | https://www.contractordocs.app/blog/plumbing-estimate-template | 200, title, JSON-LD ok, in sitemap | HTTP 200 (98 URLs) | requested | not submitted (see notes) |
+| 2 | how-to-estimate-a-drywall-job | drywall estimate | how-to / trade | https://www.contractordocs.app/blog/how-to-estimate-a-drywall-job | 200, title, JSON-LD ok, in sitemap | HTTP 200 (98 URLs) | requested | not submitted (see notes) |
+| 3 | aia-billing-pay-application | AIA billing | how-to | https://www.contractordocs.app/blog/aia-billing-pay-application | 200, title, JSON-LD ok, in sitemap | HTTP 200 (98 URLs) | requested | not submitted (see notes) |
+| 4 | purchase-order-vs-invoice | purchase order vs invoice | comparison | https://www.contractordocs.app/blog/purchase-order-vs-invoice | 200, title, JSON-LD ok, in sitemap | HTTP 200 (98 URLs) | requested | not submitted (see notes) |
+
+Improved https://www.contractordocs.app/blog/construction-proposal-template: title "Construction Proposal Template + 2 Sample
+Contractor Proposals", description, answer, a fill-in template, a second full sample (bathroom by phase), FAQ, updated
+2026-12-22 (because: 855 impr @61.1, 0 clicks; "sample contractor proposal" 69 @62.8, "contractor proposal template" 53 @66.1,
+"contractor proposal example" 43 @57.3, "contractor proposal sample" 43 @63.4). Google: request accepted. Judge 12-28.
+Improved https://www.contractordocs.app/blog/how-to-write-a-construction-invoice: title "Contractor Invoice Template: Copy,
+Fill In, Send (+ Example)", description, answer, a blank invoice to copy, updated 2026-12-22 (because: 83 impr @17.8, 0
+clicks; "contractor invoice template" KP 1K-10K). Google: request accepted. Judge 12-28.
+Related lists: plumbing invoice and plumbing scope -> plumbing estimate; material takeoff and painting estimate -> drywall;
+progress billing and retainage -> AIA billing; contractor purchase orders and estimate vs invoice -> PO vs invoice.
+Checks: lint, tsc, build and seo:check before every push (94 -> 98 pages). Pushes: b7708ad, e59acfc, b551025, b3ebdd4,
+fb03d7f, cb16cb8 (fast-forward). Note: the message of fb03d7f also names the invoice guide, but that change is in cb16cb8.
+Google: 6 accepted, no quota message. If no dialog appears after "Request indexing", look for "Indexing requested" next to the
+button before clicking again. Bing: Webmaster Tools was signed out; during the run someone signed in, but that account shows
+"Welcome, add your site" with no site in it. The import from Search Console was NOT clicked (it grants account access: owner's
+decision). IndexNow HTTP 200 covers Bing. Chrome disconnected once after the restart; a new tab fixed it.
+Data review: not due (next 2026-12-23).
 
 ### 2026-12-20 (published: 4 articles + 2 improvements + data review)
 Usage at start: weekly 31% (all models), Fable weekly 0%, no 5-hour window reported (information only). No runs on
