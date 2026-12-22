@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'how-to-estimate-a-drywall-job',
+    title: 'Drywall Estimate: How to Price a Drywall Job (With Example)',
+    description: 'How to write a drywall estimate: measure walls and ceilings, count sheets, choose the finish level, price hanging and finishing, with a full basement example.',
+    date: '2026-12-22',
+    updated: '2026-12-22',
+    author: AUTHOR,
+    category: 'Estimating & Profit',
+    readingTime: 6,
+    keywords: ['drywall estimate', 'how to estimate drywall', 'how to price a drywall job', 'drywall finish levels'],
+    related: ['material-takeoff', 'how-to-estimate-a-painting-job', 'how-to-set-your-contractor-labor-rate'],
+  },
+  {
     slug: 'plumbing-estimate-template',
     title: 'Plumbing Estimate Template (+ Repipe and Service Examples)',
     description: 'A copyable plumbing estimate template: scope by fixture, materials, labor, permit, wall repair and exclusions, with a filled-in repipe and a faucet example.',
@@ -87,7 +99,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Estimating & Profit',
     readingTime: 6,
     keywords: ['material takeoff', 'how to do a material takeoff', 'construction takeoff', 'quantity takeoff'],
-    related: ['construction-estimate-template', 'material-log-job-costing', 'how-to-estimate-a-landscaping-job', 'how-to-estimate-a-concrete-job'],
+    related: ['construction-estimate-template', 'material-log-job-costing', 'how-to-estimate-a-landscaping-job', 'how-to-estimate-a-concrete-job', 'how-to-estimate-a-drywall-job'],
   },
   {
     slug: 'final-walkthrough-checklist',
@@ -447,7 +459,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Estimating & Profit',
     readingTime: 7,
     keywords: ['how to estimate a painting job', 'painting estimate', 'how to price a paint job', 'painting labor estimate'],
-    related: ['construction-estimate-template', 'how-to-set-your-contractor-labor-rate', 'how-to-estimate-a-roofing-job'],
+    related: ['construction-estimate-template', 'how-to-set-your-contractor-labor-rate', 'how-to-estimate-a-roofing-job', 'how-to-estimate-a-drywall-job'],
   },
   {
     slug: 'how-to-set-your-contractor-labor-rate',
