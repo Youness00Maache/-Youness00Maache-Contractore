@@ -3,7 +3,7 @@ import type { BlogPostContent } from '../types.ts';
 const post: BlogPostContent = {
   slug: 'construction-proposal-template',
   answer:
-    'A construction proposal template should have nine parts: parties and job address, a short project summary, scope of work, exclusions and assumptions, price, payment schedule, timeline, terms including changes and warranty, and an acceptance block with signatures. Write the scope and exclusions first, because that is where most disputes start, then put the price right after them.',
+    'A construction proposal template covers who the job is for, a project summary, scope of work, exclusions, price, payment schedule, timeline, terms and a signature block. Below is a fill-in template to copy, plus two sample contractor proposals: a deck replacement and a bathroom remodel. Write the scope and exclusions first, then put the price right after them.',
   takeaways: [
     'A proposal explains what you will do and why the price is what it is; a bare quote only states the price.',
     'Exclusions deserve their own heading, so the client sees them before signing.',
@@ -26,7 +26,7 @@ const post: BlogPostContent = {
   },
   body: `A client comparing three contractors usually cannot judge the quality of your work yet. What they can judge is the paper in front of them. A one-line total makes them compare on price alone. A clear proposal shows them what they are buying.
 
-Below is a construction proposal template you can copy, a filled-in example and the sections that protect you after the signature.
+Below is a construction proposal template you can copy, two sample contractor proposals filled in from top to bottom, and the sections that protect you after the signature.
 
 ## What is a construction proposal?
 
@@ -34,7 +34,7 @@ A construction proposal is a written offer to do a defined piece of work for a s
 
 The words are used loosely, and the paper's wording matters more than its title. Our comparison of [estimate vs quote vs bid](/blog/estimate-vs-quote-vs-bid) explains the differences. If the client signs your proposal, read it as if it were the contract, because it may be treated as one.
 
-## Construction proposal template (copy this)
+## What sections does a contractor proposal need?
 
 | Section | What to write |
 | --- | --- |
@@ -53,7 +53,38 @@ The words are used loosely, and the paper's wording matters more than its title.
 
 You can also add a short "why us" paragraph, but keep it to facts you can show: license, insurance, photos of similar work and references the client may call.
 
-## Filled-in example
+## Construction proposal template (copy and fill in)
+
+Paste this into your own document and replace the brackets.
+
+**PROPOSAL** [number] | Date: [date] | Valid until: [date]
+
+**From:** [Business name], license [number if your state requires one], [phone], [email]
+
+**Prepared for:** [Client name], [job address]
+
+**Project summary:** You asked us to [what the client wants, in their words]. This proposal covers [the work in one sentence].
+
+**Scope of work:**
+1. [Verb + task + location + quantity]
+2. [Verb + task + location + quantity]
+3. [Cleanup and disposal]
+
+**Materials and allowances:** [products and grades]. Allowance for [item the client still has to choose]: [amount].
+
+**Not included:** [tasks the client might expect]. **This price assumes:** [conditions].
+
+**Price:** [total], [tax included or added]. **Optional:** [add-on], [price].
+
+**Payments:** [amount] on signing, [amount] when [milestone], [amount] on completion.
+
+**Timeline:** Start between [date] and [date], about [number] working days.
+
+**Changes:** Extra work is priced in writing and signed before it starts. **Warranty:** [length and what it covers].
+
+**Accepted by:** signature ________ name ________ date ________
+
+## Sample contractor proposal 1: deck replacement
 
 Example only: names, prices and dates are invented and are not market rates.
 
@@ -75,6 +106,33 @@ Example only: names, prices and dates are invented and are not market rates.
 | Optional: built-in bench | 650 |
 
 **Payment schedule:** 2,940 on signing, 3,920 when framing is complete, 2,940 when the walkthrough items are done. That is 30, 40 and 30 percent, and the three payments add up to 9,800. Deposit limits differ from state to state, so check yours before you set the first payment; see [how much deposit a contractor can ask for](/blog/how-much-deposit-can-a-contractor-ask-for).
+
+## Sample contractor proposal 2: bathroom remodel
+
+Also an invented example. This one is priced by phase, with an allowance for the items the client has not chosen yet.
+
+**Project summary:** You asked us to update the hall bathroom without moving any walls. This proposal covers a new tub, tile surround, vanity, toilet, lighting and floor in the same layout.
+
+**Scope of work:** Protect the hallway and remove the existing tub, tile, vanity, toilet and floor. Replace the shut-off valves and the tub drain. Add one GFCI outlet and a new vanity light. Install backer board, waterproofing, wall tile to 7 feet and floor tile. Install the tub, vanity, toilet and trim. Paint the walls and ceiling.
+
+**Allowance:** 1,800 for the vanity, faucet, toilet and light, included in the price. If your choices cost more or less, the difference is added or credited.
+
+**Not included:** Moving drain lines, replacing the window, heated floor, and repairs to rotted framing or subfloor found after demolition.
+
+| Phase | Example price |
+| --- | --- |
+| Demolition, protection and disposal | 1,400 |
+| Plumbing and electrical rough-in | 3,200 |
+| Waterproofing and tile | 4,600 |
+| Fixtures, including the 1,800 allowance | 2,900 |
+| Paint, trim and final cleaning | 1,300 |
+| Total | 13,400 |
+
+**Payment schedule:** 4,020 on signing, 5,360 when the tile is complete, 4,020 after the final walkthrough.
+
+**Timeline:** Start within three weeks of signing, about 15 working days. The household has no shower in this bathroom during the work.
+
+Compare the two samples. The deck has one price and a list of assumptions about the ground. The bathroom has phases and an allowance, because the unknowns are different: what the client will choose, and what is behind the tile. Use the one that is closest to your job and change the unknowns first.
 
 ## How do you write the scope of work?
 
@@ -155,6 +213,10 @@ Large commercial and public bids come with their own forms, bonding and submissi
     {
       q: 'How long should a construction proposal be?',
       a: 'As long as the job needs. A small repair may fit on one page, while a remodel often needs several pages for scope, exclusions and payments.',
+    },
+    {
+      q: 'What does a sample contractor proposal look like?',
+      a: 'It opens with the client, address and a short summary, then lists the scope, exclusions, price, payments, timeline and a signature line. This page has two filled-in samples: a deck priced as one job and a bathroom priced by phase.',
     },
     {
       q: 'How long should a proposal stay valid?',
