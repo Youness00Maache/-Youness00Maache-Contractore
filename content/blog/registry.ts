@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'plumbing-estimate-template',
+    title: 'Plumbing Estimate Template (+ Repipe and Service Examples)',
+    description: 'A copyable plumbing estimate template: scope by fixture, materials, labor, permit, wall repair and exclusions, with a filled-in repipe and a faucet example.',
+    date: '2026-12-22',
+    updated: '2026-12-22',
+    author: AUTHOR,
+    category: 'Estimating & Profit',
+    readingTime: 6,
+    keywords: ['plumbing estimate template', 'plumbing estimate', 'plumbing estimate example', 'plumbing quote template'],
+    related: ['plumbing-scope-of-work-template', 'free-plumbing-invoice-template', 'electrical-estimate-template'],
+  },
+  {
     slug: 'construction-contract-template',
     title: 'Construction Contract Template: 16 Clauses for Small Jobs',
     description: 'A construction contract template for small contractors: scope, exclusions, price, payment schedule, changes, warranty and disputes, with sample wording.',
@@ -111,7 +123,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Project Paperwork',
     readingTime: 7,
     keywords: ['plumbing scope of work template', 'plumbing scope of work', 'scope of work for plumbing', 'plumbing scope of work example'],
-    related: ['how-to-write-a-construction-scope-of-work', 'free-plumbing-invoice-template', 'change-order-form-guide'],
+    related: ['how-to-write-a-construction-scope-of-work', 'free-plumbing-invoice-template', 'change-order-form-guide', 'plumbing-estimate-template'],
   },
   {
     slug: 'how-to-estimate-a-landscaping-job',
@@ -627,7 +639,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Invoicing & Payments',
     readingTime: 7,
     keywords: ['plumbing invoice template', 'plumber invoice', 'free plumbing invoice', 'plumbing invoice example'],
-    related: ['how-to-write-a-construction-invoice', 'contractor-warranty-letter-template', 'hvac-invoice-template'],
+    related: ['how-to-write-a-construction-invoice', 'contractor-warranty-letter-template', 'hvac-invoice-template', 'plumbing-estimate-template'],
   },
   {
     slug: 'contractor-app-that-works-offline',
