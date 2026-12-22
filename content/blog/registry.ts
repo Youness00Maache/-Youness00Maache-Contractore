@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'purchase-order-vs-invoice',
+    title: 'Purchase Order vs Invoice: What Contractors Need to Know',
+    description: 'Purchase order vs invoice for contractors: who sends each one and when, what to do when a client sends you a PO, and a worked example from PO to paid invoice.',
+    date: '2026-12-22',
+    updated: '2026-12-22',
+    author: AUTHOR,
+    category: 'Project Paperwork',
+    readingTime: 6,
+    keywords: ['purchase order vs invoice', 'difference between purchase order and invoice', 'PO number on invoice', 'contractor purchase order'],
+    related: ['contractor-purchase-orders', 'estimate-vs-invoice-difference', 'how-to-write-a-construction-invoice'],
+  },
+  {
     slug: 'aia-billing-pay-application',
     title: 'AIA Billing: How to Fill Out a G702/G703 Pay Application',
     description: 'AIA billing explained for small contractors and subs: what the G702 and G703 are, each column and line, a filled-in pay application example and a checklist.',
@@ -555,7 +567,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Estimating & Profit',
     readingTime: 6,
     keywords: ['estimate vs invoice', 'difference between estimate and invoice', 'estimate vs quote', 'convert estimate to invoice'],
-    related: ['construction-estimate-template', 'how-to-write-a-construction-invoice', 'estimate-vs-quote-vs-bid'],
+    related: ['construction-estimate-template', 'how-to-write-a-construction-invoice', 'estimate-vs-quote-vs-bid', 'purchase-order-vs-invoice'],
   },
   {
     slug: 'how-to-write-a-construction-scope-of-work',
@@ -766,7 +778,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Project Paperwork',
     readingTime: 7,
     keywords: ['contractor purchase order', 'construction purchase order template', 'purchase order for materials'],
-    related: ['material-log-job-costing', 'how-to-calculate-job-profit-margin', 'work-order-template'],
+    related: ['material-log-job-costing', 'how-to-calculate-job-profit-margin', 'work-order-template', 'purchase-order-vs-invoice'],
   },
   {
     slug: 'construction-time-sheet-tracking',
