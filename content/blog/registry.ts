@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'aia-billing-pay-application',
+    title: 'AIA Billing: How to Fill Out a G702/G703 Pay Application',
+    description: 'AIA billing explained for small contractors and subs: what the G702 and G703 are, each column and line, a filled-in pay application example and a checklist.',
+    date: '2026-12-22',
+    updated: '2026-12-22',
+    author: AUTHOR,
+    category: 'Invoicing & Payments',
+    readingTime: 6,
+    keywords: ['AIA billing', 'construction pay application', 'G702 G703', 'application for payment construction'],
+    related: ['progress-billing-schedule-of-values-for-contractors', 'retainage-in-construction', 'lien-waivers-explained'],
+  },
+  {
     slug: 'how-to-estimate-a-drywall-job',
     title: 'Drywall Estimate: How to Price a Drywall Job (With Example)',
     description: 'How to write a drywall estimate: measure walls and ceilings, count sheets, choose the finish level, price hanging and finishing, with a full basement example.',
@@ -339,7 +351,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Invoicing & Payments',
     readingTime: 6,
     keywords: ['retainage in construction', 'retainage', 'construction retainage', 'retention in construction', 'retainage invoice'],
-    related: ['progress-billing-schedule-of-values-for-contractors', 'job-closeout-checklist-for-contractors', 'subcontractor-agreement-checklist'],
+    related: ['progress-billing-schedule-of-values-for-contractors', 'job-closeout-checklist-for-contractors', 'subcontractor-agreement-checklist', 'aia-billing-pay-application'],
   },
   {
     slug: 'estimate-vs-quote-vs-bid',
@@ -411,7 +423,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     category: 'Invoicing & Payments',
     readingTime: 7,
     keywords: ['progress billing', 'schedule of values', 'progress billing for contractors', 'percent complete invoice'],
-    related: ['how-to-write-a-construction-invoice', 'how-much-deposit-can-a-contractor-ask-for', 'retainage-in-construction'],
+    related: ['how-to-write-a-construction-invoice', 'how-much-deposit-can-a-contractor-ask-for', 'retainage-in-construction', 'aia-billing-pay-application'],
   },
   {
     slug: 'how-much-deposit-can-a-contractor-ask-for',
