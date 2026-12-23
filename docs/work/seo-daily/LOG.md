@@ -6,10 +6,11 @@
   timer run had skipped: weekly usage at 90%).
 - METHOD CHANGED 2026-11-24 (owner): data-first topics (Search Console + Keyword Planner volumes), SERP check, one post
   at a time, 1-2 page improvements every day. See "The method" at the top of DAILY_PROCEDURE.md.
-- Posts live from this routine: 47 (20 up to 2026-11-24 + 4 on 2026-11-26 + 4 on 2026-11-29 + 3 on 2026-12-03 + 4 on 2026-12-15 + 4 on 2026-12-16 + 4 on 2026-12-20 + 4 on 2026-12-22). Posts before it: 24. Registry order = newest first.
+- Posts live from this routine: 51 (+4 on 2026-12-23; was 47: 20 up to 2026-11-24 + 4 on 2026-11-26 + 4 on 2026-11-29 + 3 on 2026-12-03 + 4 on 2026-12-15 + 4 on 2026-12-16 + 4 on 2026-12-20 + 4 on 2026-12-22). Posts before it: 24. Registry order = newest first.
 - Last data review: 2026-12-20 (`metrics/2026-12-20.md`, Google only: Bing signed out). Next review due 2026-12-23.
 - NO RUNS 2026-12-04 to 2026-12-14, 2026-12-17 to 2026-12-19 and 2026-12-21 (the timer did not produce a run).
-- Pending Google indexing requests (pending-index): none. 2026-12-22: 6 requests accepted (4 posts + 2 improvements), no quota message. 2026-12-20: 7 requests accepted, no quota message (12-15
+- Pending Google indexing requests (pending-index): rfi-request-for-information-construction, how-to-number-invoices, how-to-estimate-a-flooring-job (quota hit 2026-12-23). Also owed: H1 improvements + the data review due 12-23.
+- (old) 2026-12-22 note: none. 2026-12-22: 6 requests accepted (4 posts + 2 improvements), no quota message. 2026-12-20: 7 requests accepted, no quota message (12-15
   and 12-16 stopped at 6); plan for 6 to 7.
 - Keyword Planner works (2026-12-15): Tools > Keyword Planner > "Get search volume and forecasts" with a keyword list,
   then set the location to United States (it starts on Morocco). It creates a draft plan; that is fine (no campaign, no
@@ -46,14 +47,14 @@ Verify every fact (laws, numbers, product features) before writing. Legal and ta
 | Rating | Working title / target query | Intent | Notes | Status |
 | --- | --- | --- | --- | --- |
 | H | notice of intent to lien / preliminary notice | question / template | KP 12-22: 100-1K each (mechanics lien 10K-100K); state rules vary a lot, not legal advice | todo |
-| H | demand letter for payment (contractor) | template | KP 12-22: 1K-10K; overlap check with past-due-invoice-letter (final notice) and client-wont-pay | todo |
+| H | demand letter for payment (contractor) | template | KP 12-22: 1K-10K | used 2026-12-23 |
 | H | conditional vs unconditional lien waiver | question | KP 12-22: 1K-10K each (unconditional +900%); GSC 6 impr each @38-42; lien-waivers-explained covers it: refresh first | todo |
-| M | request for information (RFI) construction | template | KP 12-22: 1K-10K | todo |
+| M | request for information (RFI) construction | template | KP 12-22: 1K-10K | used 2026-12-23 |
 | M | proforma invoice / deposit invoice for contractors | question | KP 12-22: proforma 10K-100K (mostly import/export intent), deposit invoice 100-1K | todo |
-| M | flooring estimate; siding estimate | how-to / trade | KP 12-22: 100-1K each (flooring +900%) | todo |
+| M | flooring estimate; siding estimate | how-to / trade | KP 12-22: 100-1K each (flooring +900%) | flooring used 2026-12-23; siding todo |
 | M | handyman / landscaping / roofing contract template | template / trade | KP 12-22: 100-1K each; not legal advice | todo |
 | M | painting / handyman / HVAC / remodeling estimate template | template / trade | KP 12-22: 100-1K each | todo |
-| M | how to number invoices | question | KP 12-22: 100-1K | todo |
+| M | how to number invoices | question | KP 12-22: 100-1K | used 2026-12-23 |
 | M | 1099 for subcontractors | question | KP 12-22: 100-1K; tax: verify with IRS pages | todo |
 | H | purchase order vs invoice | comparison | KP 12-22: 100-1K (+900%) | used 2026-12-22 |
 | H | AIA billing / construction pay application | how-to | KP 12-22: AIA billing 1K-10K | used 2026-12-22 |
@@ -124,6 +125,33 @@ Verify every fact (laws, numbers, product features) before writing. Legal and ta
 | L | how to write a change order for a handyman job (example) | how-to / trade | | todo |
 
 ## Daily entries
+
+### 2026-12-23 (published: 4 articles; no improvements, no data review)
+Usage at start: weekly 85% (all models), Fable weekly 0% (information only).
+Topics (Keyword Planner volumes from the 12-22 backlog rows, US): demand letter for payment 1K-10K, request for information
+(RFI) construction 1K-10K, how to number invoices 100-1K, flooring estimate 100-1K. No fresh Search Console query pull today.
+SERP check (WebSearch summaries): demand letter = Levelset, Siteline, Template.net, LegalTemplates (generic or lien-focused);
+RFI = Autodesk, Smartsheet, Procore (vendor templates/logs); invoice numbering = QuickBooks, Stripe, FreshBooks, Wise, Jobber
+(generic); flooring = Houzz Pro, FreshBooks, Joist, Invoice Owl (calculators). Ours add: a contractor-sequence of reminders
+before the demand and a short sample letter with attachments; a filled-in RFI with a suggested-answer line and an RFI log;
+a numbering plan per document type with a kitchen job across deposit/progress/final and void rules; a flooring estimate with
+the math checked (294 sq ft, 17 boxes, direct cost 2,578.60, 25% markup = 3,223.25, 20% margin, 10.96 per sq ft).
+Product claims: said plainly there is no RFI form; no claim of auto-numbering (only that each document has a number).
+
+| # | Slug | Target query | Intent | URL | Live (Googlebot) | IndexNow | Google request | Bing |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | demand-letter-for-payment | demand letter for payment | template | https://www.contractordocs.app/blog/demand-letter-for-payment | 200, title, JSON-LD ok, in sitemap | HTTP 200 (102 URLs) | requested | not submitted |
+| 2 | rfi-request-for-information-construction | construction rfi | question / template | https://www.contractordocs.app/blog/rfi-request-for-information-construction | 200, title, JSON-LD ok, in sitemap | HTTP 200 | PENDING-INDEX (Quota exceeded) | not submitted |
+| 3 | how-to-number-invoices | how to number invoices | question | https://www.contractordocs.app/blog/how-to-number-invoices | 200, title, JSON-LD ok, in sitemap | HTTP 200 | PENDING-INDEX | not submitted |
+| 4 | how-to-estimate-a-flooring-job | how to estimate a flooring job | how-to / trade | https://www.contractordocs.app/blog/how-to-estimate-a-flooring-job | 200, title, JSON-LD ok, in sitemap | HTTP 200 | PENDING-INDEX | not submitted |
+
+Notes: Post 1 was pushed alone (d82c81f); posts 2 to 4 were committed one by one and pushed together (22da48e) after one
+tsc/build/seo:check run (99 -> 102 pages), not one push each. Google: after 1 accepted request the next one showed "Quota
+exceeded" (the shared daily quota was probably used earlier today); the 3 other URLs are pending-index for the next run.
+NOT DONE today (next run first): H1 improvements of existing pages and the data review due 12-23 (needs a Search Console
+pull; also judge the 12-15/12-16 refreshes and the 12-22 proposal/invoice refreshes on 12-28). Bing: not opened; still
+needs the owner to sign in with the account that holds the site (IndexNow covers Bing). Related lists of older posts were
+not extended (the two closest, past-due letter and client-wont-pay, already had 3 entries).
 
 ### 2026-12-22 (published: 4 articles + 2 improvements)
 Usage at start: weekly 59% (all models), Fable weekly 0%, no 5-hour window reported (information only). No run on 12-21.
