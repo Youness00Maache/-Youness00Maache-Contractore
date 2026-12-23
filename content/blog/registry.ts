@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'how-to-number-invoices',
+    title: 'How to Number Invoices: Simple Systems for Contractors',
+    description: 'How to number invoices as a contractor: simple numbering systems with examples, how to number progress invoices, what to do when you void one, and mistakes to avoid.',
+    date: '2026-12-23',
+    updated: '2026-12-23',
+    author: AUTHOR,
+    category: 'Invoicing & Payments',
+    readingTime: 5,
+    keywords: ['how to number invoices', 'invoice numbering system', 'invoice number format', 'contractor invoice number'],
+    related: ['how-to-write-a-construction-invoice', 'purchase-order-vs-invoice', 'progress-billing-schedule-of-values-for-contractors'],
+  },
+  {
     slug: 'rfi-request-for-information-construction',
     title: 'Construction RFI: What It Is and How to Write One (Example)',
     description: 'What is an RFI in construction? Learn when to send a request for information, what to include, see a filled-in example and keep an RFI log that protects your price.',
