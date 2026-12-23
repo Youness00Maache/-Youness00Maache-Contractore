@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'demand-letter-for-payment',
+    title: 'Demand Letter for Payment: Contractor Template and Steps',
+    description: 'Demand letter for payment for contractors: when to send it, what to include, a sample letter to adapt, and how to send it so you can prove it was received.',
+    date: '2026-12-23',
+    updated: '2026-12-23',
+    author: AUTHOR,
+    category: 'Invoicing & Payments',
+    readingTime: 6,
+    keywords: ['demand letter for payment', 'contractor demand letter', 'demand letter template', 'final demand for payment'],
+    related: ['past-due-invoice-letter-templates-for-contractors', 'what-to-do-when-a-client-wont-pay-a-contractor', 'late-fee-on-invoice'],
+  },
+  {
     slug: 'purchase-order-vs-invoice',
     title: 'Purchase Order vs Invoice: What Contractors Need to Know',
     description: 'Purchase order vs invoice for contractors: who sends each one and when, what to do when a client sends you a PO, and a worked example from PO to paid invoice.',
