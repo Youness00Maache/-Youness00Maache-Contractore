@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'rfi-request-for-information-construction',
+    title: 'Construction RFI: What It Is and How to Write One (Example)',
+    description: 'What is an RFI in construction? Learn when to send a request for information, what to include, see a filled-in example and keep an RFI log that protects your price.',
+    date: '2026-12-23',
+    updated: '2026-12-23',
+    author: AUTHOR,
+    category: 'Project Paperwork',
+    readingTime: 6,
+    keywords: ['construction rfi', 'request for information construction', 'rfi template', 'rfi log'],
+    related: ['change-order-form-guide', 'daily-job-report-template', 'job-closeout-checklist-for-contractors'],
+  },
+  {
     slug: 'demand-letter-for-payment',
     title: 'Demand Letter for Payment: Contractor Template and Steps',
     description: 'Demand letter for payment for contractors: when to send it, what to include, a sample letter to adapt, and how to send it so you can prove it was received.',
