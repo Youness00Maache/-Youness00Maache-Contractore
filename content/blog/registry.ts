@@ -18,6 +18,18 @@ export const BLOG_CATEGORIES: { name: BlogCategory; slug: string; description: s
  */
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'how-to-estimate-a-flooring-job',
+    title: 'How to Estimate a Flooring Job (Worked Example)',
+    description: 'How to estimate a flooring job: measure, add waste, price materials, removal and prep, labor and markup, with a worked example and a list of exclusions to write down.',
+    date: '2026-12-23',
+    updated: '2026-12-23',
+    author: AUTHOR,
+    category: 'Estimating & Profit',
+    readingTime: 6,
+    keywords: ['how to estimate a flooring job', 'flooring estimate', 'flooring estimate template', 'flooring installation cost estimate'],
+    related: ['how-to-estimate-a-painting-job', 'construction-estimate-template', 'good-better-best-pricing-for-contractors'],
+  },
+  {
     slug: 'how-to-number-invoices',
     title: 'How to Number Invoices: Simple Systems for Contractors',
     description: 'How to number invoices as a contractor: simple numbering systems with examples, how to number progress invoices, what to do when you void one, and mistakes to avoid.',
